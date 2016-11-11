@@ -288,4 +288,4 @@ VisibilityState-arvot annetaan Button-objekteille taulukkona.
 ## Permission
 
 Mikäli objekti tarvitsee tietyn käyttäjäoikeuden, joka käyttäjällä tarvitsee olla suorittaakseen toiminto tai nähdäkseen kentän, sille annetaan taulukkona permission-enumeraatiot.
-Nämä ovat listattuna sivulla [käyttäjien oikeudet]('./Käyttäjien-oikeudet.md').
+Nämä ovat listattuna sivulla [käyttäjien oikeudet](https://github.com/Tietoarkisto/metka/wiki/K%C3%A4ytt%C3%A4jien-oikeudet).
