@@ -50,7 +50,7 @@ Tässä dokumentissa ohjeistetaan datakonfiguraatioiden muokkaus metkan sisäise
   15. [Muuttumaton järjestys *(fixedOrder)*](#muuttumaton-j%C3%A4rjestys-fixedorder)
   16. [Poisto-oikeudet *(removePermissions)*](#poisto-oikeudet-removepermissions)
   17. [Kaksisuuntainen *(bidirectional)*](#kaksisuuntainen-bidirectional)
-  18. [Kentät-esimerkkejä](#kent%C3%A4t-esimerkkej)
+  18. [Kentät-esimerkkejä](#kent%C3%A4t-esimerkkej%C3%A4)
     1. [Kentän luominen](#kent%C3%A4n-luominen)
     2. [Kentän luominen valintalistan arvolle](#kent%C3%A4n-luominen-valintalistan-arvolle)
     3. [Vapaatekstikentän luominen valintalistan vapaatekstiarvolle](#vapaatekstikent%C3%A4n-luominen-valintalistan-vapaatekstiarvolle)
