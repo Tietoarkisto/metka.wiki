@@ -6,9 +6,9 @@ Tässä dokumentissa ohjeistetaan datakonfiguraatioiden muokkaus metkan sisäise
 
 1. [Muokkauksen aloittaminen](#muokkauksen-aloittaminen)
 2. [Perustiedot](#perustiedot)
-  1. [Type *(key.type)*](#type-key-type-)
-  2. [Version *(key.version)*](#version-key-version-)
-  3. [ID-kenttä *(displayType)*](#id-kentt-displaytype-)
+  1. [Type *(key.type)*](#type-keytype)
+  2. [Version *(key.version)*](#version-keyversion)
+  3. [ID-kenttä *(displayType)*](#id-kentt%C3%A4-displaytype)
 3. [Valintalistat](#valintalistat)
   1. [Avain *(key)*](#avain-key-)
   2. [Tyyppi *(type)*](#tyyppi-type-)
