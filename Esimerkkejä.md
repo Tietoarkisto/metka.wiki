@@ -30,3 +30,24 @@ Kenttä avaimella "uusi_kentta" tulee olla konfiguroituna data configurationin p
 ```
 
 Esimerkissä on 4 erityyppistä Container-objektia sisäkkäin. Kyseisiä objekteja voi muokata [GUI-konfiguraation](https://github.com/Tietoarkisto/metka/wiki/GUI-konfiguraation-muokkaaminen) ohjeiden mukaisesti. Tässä JSONissa kenttiä on jätetty paljon tyhjiksi, jolloin niihin täydennetään automaattisesti default-arvot.
+
+
+## Uuden selection-tyyppisen kentän lisääminen
+
+Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+
+[dataconf.png](https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png)
+
+Editorissa mene **valintalistat**-välilehdelle ja luo uusi valintalista. Täytä listalle **avain** (yleensä xxx_list, jossa xxx on listaa käyttävän kentän avain) ja anna sille arvoja.
+Lisäohjeita valintalistojen luontiin [datakonfiguraatiosta](https://github.com/Tietoarkisto/metka/wiki/Datakonfiguraation-muokkaaminen#valintalistat) **kentät**-osiosta!
+
+[value_list.png](https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/value_list.png)
+
+Lisättyäsi listan mene **kentät**-välilehdelle ja luo uusi kenttä. Täytä kentälle **avain**, muuta sen tyypiksi "**SELECTION**" ja anna sille äsken tekemäsi **valintalista** arvoksi.
+Lisäohjeita kenttien luontiin [datakonfiguraatiosta](https://github.com/Tietoarkisto/metka/wiki/Datakonfiguraation-muokkaaminen#kent%C3%A4t) kentät-osiosta.
+
+[value.png](https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/value.png)
+
+Lopuksi lisää kenttä GUI-konfiguraation haluamaasi CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
+
+
