@@ -54,3 +54,25 @@ Kun olet sulkenut editorin OK-napista, muista vielä tallentaa datakonfiguraatio
 Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
 
 
+## Uuden viittauslistan lisääminen
+
+Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png|alt=DATACONF.png]]
+
+Listalle tehdään ensin viittaus konfiguraation Viitaukset-välilehdeltä. Lisää uusi viittaus ja täytä sille arvot. Esimerkiksi: Jos halutaan tehdä viittauslista jolla löydetään kaikki sarjat, arvoihin asetetaan haluamasi avain, Viittaustyyppi - **REVISIONABLE**, Viittauksen kohde - **SERIES** ja polku tekstiin esim. **seriesname**
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/references.png|alt=references.png]]
+
+Seuraavaksi luo lista, joka osoittaa luomallesi viittaukselle. Luo listasi **Valintalistat**-välilehdellä. Täytä  sille **avain** (yleensä xxx_list, jossa xxx on listaa käyttävän kentän avain), muuta sen **tyypiksi** REFERENCE ja aseta **viittaukseksi** juuri luomasi viittaus.
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/ref_list.png|alt=ref_list.png]]
+
+Lisättyäsi listan mene **kentät**-välilehdelle ja luo uusi kenttä. Täytä kentälle **avain**, muuta sen tyypiksi "**SELECTION**" ja anna sille äsken tekemäsi **valintalista** arvoksi.
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/ref_value.png|alt=ref_value.png]]
+
+**HUOM!**
+Kun olet sulkenut editorin OK-napista, muista vielä tallentaa datakonfiguraatio Tallenna-napista. Editori muokkaa muokkaa tekstikenttää, ei tallenna arvoja.
+
+Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
