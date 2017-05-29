@@ -48,6 +48,9 @@ Lisäohjeita kenttien luontiin [datakonfiguraatiosta](https://github.com/Tietoar
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/value.png|alt=value.png]]
 
+**HUOM!**
+Kun olet sulkenut editorin OK-napista, muista vielä tallentaa datakonfiguraatio Tallenna-napista. Editori muokkaa muokkaa tekstikenttää, ei tallenna arvoja.
+
 Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
 
 
