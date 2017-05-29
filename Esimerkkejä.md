@@ -32,7 +32,7 @@ Kenttä avaimella "uusi_kentta" tulee olla konfiguroituna data configurationin p
 Esimerkissä on 4 erityyppistä Container-objektia sisäkkäin. Kyseisiä objekteja voi muokata [GUI-konfiguraation](https://github.com/Tietoarkisto/metka/wiki/GUI-konfiguraation-muokkaaminen) ohjeiden mukaisesti. Tässä JSONissa kenttiä on jätetty paljon tyhjiksi, jolloin niihin täydennetään automaattisesti default-arvot.
 
 
-## Uuden selection-tyyppisen kentän lisääminen
+## Uuden listakentän lisääminen
 
 Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
 
@@ -54,7 +54,7 @@ Kun olet sulkenut editorin OK-napista, muista vielä tallentaa datakonfiguraatio
 Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
 
 
-## Uuden viittauslistan lisääminen
+## Uuden viittauslistakentän lisääminen
 
 Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
 
