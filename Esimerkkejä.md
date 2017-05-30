@@ -101,53 +101,53 @@ Lopuksi lisää tekemäsi kenttä GUI-konfiguraatioon. Alla esimerkki kentän li
 
 ```
 {
-"type": "TAB",
-"content": [{
-                    "type": "COLUMN",
-                    "rows": [{
-                            "type": "ROW",
-                            "cells": [{
-					"type": "CELL",
+	"type": "TAB",
+	"content": [{
+		"type": "COLUMN",
+		"rows": [{
+            		"type": "ROW",
+		            "cells": [{
+			        "type": "CELL",
 					"&title":{
-							"default":"Alilista testi"
-						},
+						"default":"Alilista testi"
+					},
 					"field": {
-						"key": "alilista_test",
-"columnFields":["alilista","alilista2"],
-"dialogTitle":{
-"key": "alilista_test",
-"MODIFY": {
-"default": "Muokkaa-ikkunan otsikko"
-},
-"ADD":{
-"default":"Lisää-ikkunan otsikko"
-},
-"VIEW":{
-"default":"Tarkastele-ikkunan otsikko"
-}
-}
+					    "key": "alilista_test",
+		                            "columnFields":["alilista","alilista2"],
+		                            "dialogTitle":{
+		                                "key": "alilista_test",
+		                                "MODIFY": {
+		                                	"default": "Muokkaa-ikkunan otsikko"
+		                            	},
+		                        	"ADD":{
+		                            		"default":"Lisää-ikkunan otsikko"
+						},
+						"VIEW":{
+							"default":"Tarkastele-ikkunan otsikko"
 						}
-				     }]
-                            }]
-                }]
-},
+					}
+				}
+			}]
+		}]
+	}]
+}
 ```
 
 Seuraavanlainen JSON-objekti tulee lisätä GUI-konfiguraation fieldTitles-osaan
 
 ```
 "alilista1": {
-            "key": "alilista1",
-            "&title": {
-                "default": "Alilista 1"
-            }
-        },
-        "alilista2": {
-            "key": "alilista2",
-            "&title": {
-                "default": "Alilista 2"
-            }
+	"key": "alilista1",
+        "&title": {
+        	"default": "Alilista 1"
         }
+},
+"alilista2": {
+	"key": "alilista2",
+        "&title": {
+        	"default": "Alilista 2"
+        }
+}
 ```
 
 Kuvat valmiista kentästä ja modaalista
