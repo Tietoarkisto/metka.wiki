@@ -80,9 +80,9 @@ Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin
 
 ## Uuden modaalillisen listan luominen
 
-Tässä osiossa luodaan lista, jolla on yhdellä rivillä monta arvoa. Arvot asetetaan sivulle aukeavassa modaalissa, kun käytäjä painaa "lisää" lisätäkseen rivin.
+Tässä osiossa luodaan lista, jolla on yhdellä rivillä monta valintalisata arvoina. Arvot asetetaan sivulle aukeavassa modaalissa, kun käytäjä painaa "lisää" lisätäkseen rivin.
 
-Listakenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+Listakentät täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png|alt=DATACONF.png]]
 
