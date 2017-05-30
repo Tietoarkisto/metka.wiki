@@ -18,7 +18,7 @@ Kenttä avaimella "uusi_kentta" tulee olla konfiguroituna data configurationin p
 					"type":"CELL",
 					"&title":{
 							"default":"Kentän title"
-						}					
+						},			
 					"field":{
 						"key":"uusi_kentta"
 						}
@@ -34,7 +34,7 @@ Esimerkissä on 4 erityyppistä Container-objektia sisäkkäin. Kyseisiä objekt
 
 ## Uuden listakentän lisääminen
 
-Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+Listakenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png|alt=DATACONF.png]]
 
@@ -56,7 +56,7 @@ Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin
 
 ## Uuden viittauslistakentän lisääminen
 
-Selection-kenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+Listakenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png|alt=DATACONF.png]]
 
@@ -76,3 +76,82 @@ Lisättyäsi listan mene **kentät**-välilehdelle ja luo uusi kenttä. Täytä 
 Kun olet sulkenut editorin OK-napista, muista vielä tallentaa datakonfiguraatio Tallenna-napista. Editori muokkaa muokkaa tekstikenttää, ei tallenna arvoja.
 
 Lopuksi lisää kenttä GUI-konfiguraation haluamaasi paikkaan CELL-containeriin "Uuden kentän lisääminen GUI-konfiguraatiosta" -ohjeen mukaisesti
+
+
+## Uuden modaalillisen listan luominen
+
+Tässä osiossa luodaan lista, jolla on yhdellä rivillä monta arvoa. Arvot asetetaan sivulle aukeavassa modaalissa, kun käytäjä painaa "lisää" lisätäkseen rivin.
+
+Listakenttä täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-sivulla, avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto ja paina "**Editoi**".
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/DATACONF.png|alt=DATACONF.png]]
+
+Luodaan ensin kaksi listaa **Valintalistat**-välilehdeltä.
+Kummallekin listalle luodaan ensin "normaali" lista alle. Listat luodaan kuten ylemmissä esimerkeissä.
+
+Tämän jälkeen molemmille listoille tulee tehdä **SELECTION**-tyyppinen kenttä **Kentät**-välilehdeltä. Tässä tapauksessa täytyy laittaa ruksi checkboxiin **On alikenttä** ja valita **Valintalistaksi** äsken tekemäsi alilista.
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/alilista_kentta.png|alt=alilista_kentta.png]]
+
+Lopuksi, kun molemmista kentistäsi on olemassa **SELECTION**-tyyppinen kenttä, yhdistä kentät **CONTAINER**-tyyppiseksi kentäksi. Tämä tapahtuu **Kentät**-välilehdeltä, tee uusi kenttä ja anna sille **kenttätyypiksi CONTAINER**. Lisää kentälle alikentiksi äsken tekemäsi 2 **SELECTION**-kenttää.
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/yhdistetty_alilistat.png|alt=yhdistetty_alilistat.png]]
+
+Lopuksi lisää tekemäsi kenttä GUI-konfiguraatioon. Alla esimerkki kentän lisäämisestä uuteen **TAB**-containeriin. **Field**-objektille tulee antaa esimerkin mukaisesti **columnFields**-objektille container-kentän sisällä olevien listojen avaimet (Otsikot tulee myös määritellä **fieldTitles**-osiossa GUI-konfiguraatiossa ja näihin tulee referoida avaimilla). Voidaan myös määrittää koko aukeavalle modaalille title **dialogTitle**-objektiin esimerkin mukaisesti. Lisäohjeita alilistojen konfigurointiin löytyy [GUI-konfiguraation dokumentaatiosta](https://github.com/Tietoarkisto/metka/wiki/GUI-konfiguraation-muokkaaminen).
+
+```
+{
+"type": "TAB",
+"content": [{
+                    "type": "COLUMN",
+                    "rows": [{
+                            "type": "ROW",
+                            "cells": [{
+					"type": "CELL",
+					"&title":{
+							"default":"Alilista testi"
+						},
+					"field": {
+						"key": "alilista_test",
+"columnFields":["alilista","alilista2"],
+"dialogTitle":{
+"key": "alilista_test",
+"MODIFY": {
+"default": "Muokkaa-ikkunan otsikko"
+},
+"ADD":{
+"default":"Lisää-ikkunan otsikko"
+},
+"VIEW":{
+"default":"Tarkastele-ikkunan otsikko"
+}
+}
+						}
+				     }]
+                            }]
+                }]
+},
+```
+
+Seuraavanlainen JSON-objekti tulee lisätä GUI-konfiguraation fieldTitles-osaan
+
+```
+"alilista1": {
+            "key": "alilista1",
+            "&title": {
+                "default": "Alilista 1"
+            }
+        },
+        "alilista2": {
+            "key": "alilista2",
+            "&title": {
+                "default": "Alilista 2"
+            }
+        }
+```
+
+Kuvat valmiista kentästä ja modaalista
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaalilista.png|alt=modaalilista.png]]
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaali.png|alt=modaali.png]]
