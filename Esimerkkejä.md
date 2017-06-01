@@ -187,7 +187,7 @@ define(function (require) {
     'use strict';
 
     return function(options) {
-        this.flick(function() {
+        this.click(function() {
             require('./../../modal')($.exted(true, require('./../../optionsBase')(options), {
                 '&title': {
                     default: "Modaalin otsikko"
@@ -212,3 +212,5 @@ define(function (require) {
 ```
 
 Itse modaalin luominen ja avaaminen onnistuu siis 'require'-funktiolla. Modaalin konfiguraation rakenne löytyy [modal.js:stä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/modal.js)
+
+Käytännön esimerkki modaalin luonnista/käytöstä löytyy [esimerkiksi täältä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/custom/buttons/exportDDI.js)
