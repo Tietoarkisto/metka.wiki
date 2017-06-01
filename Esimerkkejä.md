@@ -176,3 +176,39 @@ Seuraavaksi luo operaatiolle uusi kohde lisää-napista. Tässä tapauksessa hal
 Sarjoituksen rajoitteet käyttävät suurilta osin samoja komponentteja, kuin rajoitteet-välilehdellä ja ne kannattaa suurimmaksi osaksi konfiguroida sieltä puolelta selkeyden vuoksi.
 
 Lisädokumentaatiota sarjoitusten tekoon [täältä](https://github.com/Tietoarkisto/metka/blob/master/documentation/restrictions_design_pseudo.txt).
+
+
+## Uuden modaali-ikkunan luominen ja avaaminen
+
+Uuden modaali-ikkunan luominen tulee hoitaa koodin puolelta, javascript-tiedostoista riippuen siitä, mihin/mistä modaali halutaan avata. Esimerkiksi: voit tehdä uuden customButton.js-tiedoston buttons-kansioon ja tehdä sille click-handlerin
+
+```
+define(function (require) {
+    'use strict';
+
+    return function(options) {
+        this.flick(function() {
+            require('./../../modal')($.exted(true, require('./../../optionsBase')(options), {
+                '&title': {
+                    default: "Modaalin otsikko"
+                },
+                defaultLang: "DEFAULT",
+                dataConf: {
+                    fields: {
+                        // Tähän Data Konfiguraation mukainen kenttä/kentät
+                    }
+                },
+                content: [
+                    // Tähän GUI-konfiguraation mukainen content
+                ], 
+                buttons: [{
+                    type: 'DISMISS' // Olemassaolevat napit löytyvät täältä:
+ https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/buttons.js
+                }]
+            }
+        })
+    }
+}
+```
+
+Itse modaalin luominen ja avaaminen onnistuu siis 'require'-funktiolla. Modaalin konfiguraation rakenne löytyy [modal.js:stä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/modal.js)
