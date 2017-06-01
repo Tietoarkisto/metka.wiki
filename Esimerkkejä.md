@@ -11,7 +11,7 @@
 
 
 Seuraavanlaisella JSON:illa lisätään yksinkertaisin mahdollinen kenttä uuteen tabiin GUI-konfiguraatiolle.
-JSON lisätään muiden TAB-tyyppisten Container-objektien rinnalle
+JSON lisätään muiden TAB-tyyppisten Container-objektien rinnalle.
 Kenttä avaimella "uusi_kentta" tulee olla konfiguroituna data configurationin puolelta, ohjeet siihen [Datakonfiguraation muokkaaminen](https://github.com/Tietoarkisto/metka/wiki/Datakonfiguraation-muokkaaminen) -sivulla.
 
 ```
