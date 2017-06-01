@@ -213,4 +213,4 @@ define(function (require) {
 
 Itse modaalin luominen ja avaaminen onnistuu siis 'require'-funktiolla. Modaalin konfiguraation rakenne löytyy [modal.js:stä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/modal.js)
 
-Käytännön esimerkkejä modaalin luonnista/käytöstä löytyy mm.[täältä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/custom/buttons/exportDDI.js)
+Käytännön esimerkkejä modaalin luonnista/käytöstä löytyy mm. [täältä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/custom/buttons/exportDDI.js)
