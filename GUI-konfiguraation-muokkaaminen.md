@@ -157,7 +157,7 @@ Selitteissä viitattavat tietotyypit tarkoittavat kentän tyyppiä datakonfigura
 | displayType|  enumeraatio [(DisplayType)](#displaytype)|| Yliajaa kentän normaalin näkymän. Käytetään esimerkiksi erikoistarkoitukseen luoduissa kentissä, jolloin arvo on "CUSTOM_JS" |
 | multiline|  boolean| false | Asettaa kentän moniriviseksi. Voidaan käyttää esimerkiksi STRING-tyyppisissä kentissä isomman tekstilaatikon näyttämiseksi. |
 | disableRemoval|  boolean  |false| Mikäli arvoksi asetetaan true, piilotetaan CONTAINER- tai REFERENCECONTAINER-tyyppisen solun riveiltä poistopainike.|
-| showSaveInfo| boolean| false | Mikäli arvo on true, näyttää kentän viimeisemmän tallennusajan ja tallentajan. |
+| showSaveInfo| boolean| false | Mikäli arvo on true, näyttää CONTAINER-tyyppisen kentän viimeisemmän tallennusajan ja tallentajan. |
 | showReferenceValue | boolean| false | Käytettävissä vain REFERENCECONTAINER-tyyppisillä kentillä. Mikäli arvo on true, näyttää viitatun referenssin 'valuePath'-kentässä viitatun arvon näkymässä. |
 | showReferenceType| boolean| false | Mikäli arvo on true, näyttää viitatun revision tyypin. |
 | displayHeader|  boolean |true| Käytettävissä vain kentillä joiden tietotyyppi on  CONTAINER. Mikäli arvo on true, näytetään kentän nimi rivin otsikkona. |
