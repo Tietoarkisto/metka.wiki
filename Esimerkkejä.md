@@ -4,6 +4,7 @@
 2. [Uuden listakentän lisääminen](#uuden-listakentän-lisääminen)
 3. [Uuden viittauslistakentän lisääminen](#uuden-viittauslistakentän-lisääminen)
 4. [Uuden modaalillisen listan luominen](#uuden-modaalillisen-listan-luominen)
+5. [Sarjoitusten käyttö](#sarjoitusten-käyttö)
 
 ## Uuden kentän lisääminen GUI-konfiguraatiosta
 
