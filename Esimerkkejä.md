@@ -96,7 +96,7 @@ Listakentät täytyy ensin luoda datakonfiguraation puolelta. Metkan asetukset-s
 Luodaan ensin kaksi listaa **Valintalistat**-välilehdeltä.
 Kummallekin listalle luodaan ensin "normaali" lista alle. Listat luodaan kuten ylemmissä esimerkeissä.
 
-Tämän jälkeen molemmille listoille tulee tehdä **SELECTION**-tyyppinen kenttä **Kentät**-välilehdeltä. Tässä tapauksessa täytyy laittaa ruksi checkboxiin **On alikenttä** ja valita **Valintalistaksi** äsken tekemäsi alilista.
+Tämän jälkeen molemmille listoille tulee tehdä **SELECTION**-tyyppinen kenttä **Kentät**-välilehdeltä. Tässä tapauksessa täytyy laittaa ruksi checkboxiin **On alikenttä** ja valita **Valintalistaksi** äsken tekemäsi lista.
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/alilista_kentta.png|alt=alilista_kentta.png]]
 
@@ -162,3 +162,16 @@ Kuvat valmiista kentästä ja modaalista
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaalilista.png|alt=modaalilista.png]]
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaali.png|alt=modaali.png]]
+
+
+## Sarjoitusten käyttö
+
+Esimerkkitapauksena sarjoitusten (cascade) tekoon käytetään yksinkertaista logiikkaa "Jos poistan sarjan, poista myös kaikki siihen liittyvät aineistot." Sarjoituksia luodaan metkan asetukset-sivulla: avaa konfiguraatiotiedostot-välilehti, lataa muokattava konfiguraatiotiedosto, tässä tapauksessa SERIES ja paina "**Editoi**". Mene sarjoitukset-välilehdelle ja lisää uusi sarjoitus. Valitse **operaation tyypiksi** REMOVE_LOGICAL, koska tämän sarjoituksen halutaan laukeavan silloin, kun SERIES:ille tehdään REMOVE_LOGICAL-operaatio.
+
+Seuraavaksi luo operaatiolle uusi kohde lisää-napista. Tässä tapauksessa halutaan, että kohteeksi haetaan kaikki sarjat, joilla series-arvo on poistettavan sarjan ID. Valitaan **kohteen tyypiksi** QUERY ja **kohteen sisällöksi** kirjoitetaan eksperttihaun mukainen lause "+key.configuration.type:STUDY +series.value:{id}", jossa {id} on poistettavan sarjan ID-arvo. 
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/sarjoitus.png|alt=sarjoitus.png]]
+
+Sarjoituksen rajoitteet käyttävät suurilta osin samoja komponentteja, kuin rajoitteet-välilehdellä ja ne kannattaa suurimmaksi osaksi konfiguroida sieltä puolelta selkeyden vuoksi.
+
+Lisädokumentaatiota sarjoitusten tekoon [täältä](https://github.com/Tietoarkisto/metka/blob/master/documentation/restrictions_design_pseudo.txt).
