@@ -171,7 +171,7 @@ Kuvat valmiista kentästä ja modaalista
 
 Esimerkkitapauksena luodaan **REFERENCECONTAINER**-tyyppinen kenttä, jolla haetaan kaikista aineistoista referenssejä, ja listataan niistä ID ja otsikko. 
 
-Ensimmäisenä listalle tulee luoda viittaus. Referenssi luodaan datakonfiguraation editorista **viittaukset**-välilehdeltä. Luo uusi viittaus ja anna sille **viittausavain**, **viittaustyypiksi** REVISIONABLE,  **viittauksen kohteeksi** STUDY ja **polku tekstiin** -kenttään "title" (kentän juurielementti on tässä tapauksessa RevisionDatan fieldit) Lisädokumentaatiota konfiguroinnista löytyy (täältä)[https://github.com/Tietoarkisto/metka/blob/master/documentation/changes/dataformat_changes_2014.03.31_Referenssimuutos.odt].
+Ensimmäisenä listalle tulee luoda viittaus. Referenssi luodaan datakonfiguraation editorista **viittaukset**-välilehdeltä. Luo uusi viittaus ja anna sille **viittausavain**, **viittaustyypiksi** REVISIONABLE,  **viittauksen kohteeksi** STUDY ja **polku tekstiin** -kenttään "title" (kentän juurielementti on tässä tapauksessa RevisionDatan fieldit) Lisädokumentaatiota konfiguroinnista löytyy [täältä](https://github.com/Tietoarkisto/metka/blob/master/documentation/changes/dataformat_changes_2014.03.31_Referenssimuutos.odt).
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/study_viittaus.png|alt=study_viittaus.png]]
 
