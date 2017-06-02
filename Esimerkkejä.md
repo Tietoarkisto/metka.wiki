@@ -4,7 +4,9 @@
 2. [Uuden listakentän lisääminen](#uuden-listakentän-lisääminen)
 3. [Uuden viittauslistakentän lisääminen](#uuden-viittauslistakentän-lisääminen)
 4. [Uuden modaalillisen listan luominen](#uuden-modaalillisen-listan-luominen)
-5. [Sarjoitusten käyttö](#sarjoitusten-käyttö)
+5. [Uuden REFERENCECONTAINER-kentän luonti](#uuden-referencecontainer-kentän-luonti)
+6. [Sarjoitusten käyttö](#sarjoitusten-käyttö)
+7. [Uuden modaali-ikkunan luominen ja avaaminen](#uuden-modaali-ikkunan-luominen-ja-avaaminen)
 
 ## Uuden kentän lisääminen GUI-konfiguraatiosta
 
@@ -163,6 +165,72 @@ Kuvat valmiista kentästä ja modaalista
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaalilista.png|alt=modaalilista.png]]
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/modaali.png|alt=modaali.png]]
+
+
+## Uuden REFERENCECONTAINER-kentän luonti
+
+Esimerkkitapauksena luodaan **REFERENCECONTAINER**-tyyppinen kenttä, jolla haetaan kaikista aineistoista referenssejä, ja listataan niistä ID ja otsikko. 
+
+Ensimmäisenä listalle tulee luoda viittaus. Referenssi luodaan datakonfiguraation editorista **viittaukset**-välilehdeltä. Luo uusi viittaus ja anna sille **viittausavain**, **viittaustyypiksi** REVISIONABLE,  **viittauksen kohteeksi** STUDY ja **polku tekstiin** -kenttään "title" (kentän juurielementti on tässä tapauksessa RevisionDatan fieldit) Lisädokumentaatiota konfiguroinnista löytyy (täältä)[https://github.com/Tietoarkisto/metka/blob/master/documentation/changes/dataformat_changes_2014.03.31_Referenssimuutos.odt].
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/study_viittaus.png|alt=study_viittaus.png]]
+
+Seuraavaksi viittaukselle luodaan **REFERENCECONTAINER**-tyyppinen kenttä. Kenttä luodaan **Kentät**-välilehdeltä.
+Anna kentälle kenttäavain, **kenttätyypiksi** REFERENCECONTAINER ja ja hae **viitteen avaimeksi** juuri luomasi studies_ref-viittaus.
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/referencecontainer.png|alt=referencecontainer.png]]
+
+Seuraavaksi tee listalla näytettäville kentille **DEPENDENCY**-tyyppiset viittaukset **viittaukset**-välilehdeltä. Anna viittauksille viittausavaimet (studyid_ref ja studytitle_ref), **viittaustyypiksi** DEPENDENCY, molemmille **viittauksen kohteeksi** äsken tekemäsi REFERENCECONTAINER (tässä tapauksessa studies) ja **polku arvoon** -kenttään id-dependencylle **studyid** ja title-dependencylle **title** (näissä myös juuri RevisionDatan fields-objektissa).
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency.png|alt=dependency.png]]
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency_title.png|alt=dependency_title.png]]
+
+Tee molemmille DEPENDENCY:ille REFERENCE-tyyppinen kenttä **Kentät**-välilehdeltä. Anna kentille avaimet (studytitle, studyids - studyids siksi, että studyid on varattu samannimiselle STRING-tyyppiselle kentälle). Anna **kenttätyypiksi** REFERENCE, ruksaa **on alikenttä** ja anna **viitteen avaimeksi** vastaava viittaus, jonka äsken loit (studyids:ille studyid_ref ja studytitle:lle studytitle_ref).
+
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency.png|alt=reference_field.png]]
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency_title.png|alt=reference_field_title.png]]
+
+Lopuksi muokkaa luomaasi REFERENCECONTAINER:ia ja lisää sille alikentiksi nämä kaksi kenttää.
+
+Kun datakentät ovat valmiit, vie GUI-konfiguraation mukainen field-objekti haluamaasi CELL-containeriin
+```
+"field": {
+    "key": "studies",
+    "columnFields": [
+        "studyids",
+        "studytitle"
+    ],
+    "dialogTitle": {
+        "key": "studies",
+        "&ADD": {
+            "default": "Lisää aineisto"
+        }
+    }
+}
+```
+
+Varmista vielä, että GUI-konfiguraation fieldTitles-osasta löytyy kaikki määrittämäsi **title**-arvot
+
+```
+"studies": {
+    "key": "studies",
+    "&title": {
+        "default": "Aineisto"
+    }
+},
+"studyids": {
+    "key": "studyids",
+    "&title": {
+        "default": "Aineiston numero"
+    }
+},
+"studytitles": {
+    "key": "studytitles",
+    "&title": {
+        "default": "Aineiston nimi"
+    }
+},
+```
 
 
 ## Sarjoitusten käyttö
