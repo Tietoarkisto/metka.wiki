@@ -321,6 +321,6 @@
 |   | <sub>vargrouptitle <a name='vargrouptitle'></a></sub> |   | <sub>vargroups.vargrouptitle</sub> | <sub>STRING</sub> | <sub>[Kentän arvo](#kentän_arvo)</sub> |   |
 |   | <sub>vargroupvars <a name='vargroupvars'></a></sub> | <sub>[varlabel](#varlabel)</sub> | <sub>vargroups.vargroupvars</sub> | <sub>REFERENCECONTAINER</sub> | <sub>[Referenssiarvo](#rerefenssiarvo)</sub> | REVISION (STUDY_VARIABLE)  |
 |   | <sub>vargrouptexts <a name='vargrouptexts'></a></sub> | <sub>[vargrouptext](#vargrouptext)</sub> | <sub> ei haettavissa. </sub> | <sub>CONTAINER</sub> |   |   |
-| <sub>Teksti</sub> | <sub>vargrouptext <a name='vargrouptext'></a></sub> |   | <sub>vargrouptexts.vargrouptext</sub> | <sub>STRING</sub> | <sub>[Kentän arvo](#kentän_arvo)</sub> |   |
+| <sub>Teksti</sub> | <sub>vargrouptext <a name='vargrouptext'></a></sub> |   | <sub>vargroups.vargrouptexts.vargrouptext</sub> | <sub>STRING</sub> | <sub>[Kentän arvo](#kentän_arvo)</sub> |   |
 
 
