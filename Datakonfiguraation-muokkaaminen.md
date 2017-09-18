@@ -559,7 +559,7 @@ Operaation kohteelle valitaan tyyppi, joka määrittelee minkälainen tarkistus 
 Valittavien kohteiden tyypit ja niille annettavat sisällöt ovat seuraavat:
 
 |Enumeraatio|selite|sisältö|
-|:--|:--|:--|:--|
+|:--|:--|:--|
 |FIELD|Tarkistus tehdään revision kenttää vasten| Tarkistettavan kentän nimi |
 |VALUE|Tarkistus tehdään revision kentän arvoa vasten|Arvo jota vasten tarkistus tehdään. Tarkistuksen tyyppi tulee määritellä VALUE-tyyppisen kentän emokentässä. Esimerkki tästä kohdassa [Esimerkki kentän arvon tarkastamisesta](#esimerkki-kentan-arvon-rajoittamisesta) |
 |NAMED|Tarkistus tehdään nimettyä rajoitetta vasten|Nimetyn rajoitteen nimi.|
