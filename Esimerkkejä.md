@@ -295,6 +295,11 @@ Esimerkiksi children-kohdetta käytetään, kun halutaan tarkistusten koskevan c
 
 ### Language-kohteen käyttö
 
-Language-tarkistus siirtää tarkistuksen osoittamaan ainoastaan kohteen arvoksi annettuun kieleen (fi/en/se).
+Language-tyyppisellä kohteella on tarkoitus siirtää tarkistuksen osoittamaan ainoastaan kohteen arvoksi annettuun kieleen (fi/en/se).
 
 Esimerkiksi language-kohdetta voidaan käyttää, jos halutaan varmistaa, että englanninkielinen otsikko on asetettu. Tällöin valitaan ensin kohteeksi title-kenttä FIELD-kohteella ja lisätään sille LANGUAGE-kohteen tyyppinen tarkistus ja sille tarkistuksen tyypiksi NOT_EMPTY. Tarkistuksen kohteen sisällöksi annetaan "en".
+
+
+### Query-kohteen käyttö
+
+Query-tyyppisellä kohteella on tarkoitus hakea eksperttihaun syntaksilla kohteita, joihin rajoitus osoitetaan. Voidaan esimerkiksi antaa rajoitteelle Query-tyyppinen kohde
