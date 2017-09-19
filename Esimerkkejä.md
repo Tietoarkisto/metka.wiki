@@ -7,7 +7,7 @@
 5. [Uuden REFERENCECONTAINER-kentän luonti](#uuden-referencecontainer-kentän-luonti)
 6. [Sarjoitusten käyttö](#sarjoitusten-käyttö)
 7. [Uuden modaali-ikkunan luominen ja avaaminen](#uuden-modaali-ikkunan-luominen-ja-avaaminen)
-8. [PARENT- ja CHILDREN-rajotteiden käyttö](#parent--ja-children-kohteiden-käyttö-rajoituksissa)
+8. [Rajoitusten käyttö](#rajoitusten-käyttö)
 
 ## Uuden kentän lisääminen GUI-konfiguraatiosta
 
@@ -284,8 +284,17 @@ Itse modaalin luominen ja avaaminen onnistuu siis 'require'-funktiolla. Modaalin
 
 Käytännön esimerkkejä modaalin luonnista/käytöstä löytyy mm. [täältä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/custom/buttons/exportDDI.js)
 
-## Parent- ja Children-kohteiden käyttö rajoituksissa
+## Rajoitusten käyttö
 
-Parent- ja children-kohteet ovat kontekstia siirtäviä kohteita. Niille ei tule tarkistuksia, vaan ne ainoastaan siirtävät tarkistamiskontekstia ylöspäin tai alaspäin kenttien hierarkiassa.
+# Parent- ja Children-kohteiden käyttö
+
+Parent- ja children-kohteet ovat ainoastaan kontekstia siirtäviä kohteita. Niille ei tule tarkistuksia, vaan ne ainoastaan siirtävät tarkistamiskontekstia ylöspäin tai alaspäin kenttien hierarkiassa.
 
 Esimerkiksi children-kohdetta käytetään, kun halutaan tarkistusten koskevan container- tai referencecontainer-kenttien rivejä. Voidaan siis osoittaa rajoitus ensin tätä parent-container/referencecontainer-kenttää, antaa sille kohteeksi children ja antaa seuraavaksi kohteeksi kentän, joka sijaitsee kyseisen containerin sisällä. Seuraavaksi, kun kohdistetulle kentälle asetetaan tarkistus, tämä tarkistus tehdään containerin jokaisen rivin kohdalla. Parent-kohde toimii samalla ajatuksella, mutta ylöspäin tässä hierarkiassa - containerin sisällä olevasta kentästä voidaan konteksti siirtää itse containeriin.
+
+
+# Language-kohteen käyttö
+
+Language-tarkistus siirtää tarkistuksen osoittamaan ainoastaan kohteen arvoksi annettuun kieleen (fi/en/se).
+
+Esimerkiksi language-kohdetta voidaan käyttää, jos halutaan varmistaa, että englanninkielinen otsikko on asetettu. Tällöin valitaan ensin kohteeksi title-kenttä FIELD-kohteella ja lisätään sille LANGUAGE-kohteen tyyppinen tarkistus ja sille tarkistuksen tyypiksi NOT_EMPTY. Tarkistuksen kohteen sisällöksi annetaan "en".
