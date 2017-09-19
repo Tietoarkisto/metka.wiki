@@ -302,4 +302,4 @@ Esimerkiksi language-kohdetta voidaan käyttää, jos halutaan varmistaa, että 
 
 ### Query-kohteen käyttö
 
-Query-tyyppisellä kohteella on tarkoitus hakea eksperttihaun syntaksilla kohteita, joihin rajoitus osoitetaan. Voidaan esimerkiksi antaa rajoitteelle Query-tyyppinen kohde
+Query-tyyppisellä kohteella on tarkoitus hakea eksperttihaun syntaksilla kohteita, joihin rajoitus osoitetaan. Voidaan esimerkiksi antaa rajoitteelle Query-tyyppinen kohde, jolle annetaan arvoksi "+key.configuration.type:STUDY +title:/Otsikko.*/" jolloin kohteeksi saadaan kaikki aineistot, joiden otsikko alkaa sanalla "Otsikko". Tämän jälkeen rajoitteelle voidaan antaa kohteita aivan, kuten aineistoille muutenkin.
