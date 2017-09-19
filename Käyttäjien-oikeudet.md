@@ -6,35 +6,35 @@ Tässä dokumentissa käydään oikeudet yksitellen läpi.
 
 | Enumeraatio          | Selite           |
 | :------------- |:-------------   |
-|HAS_MINIMUM_PERMISSION| Minimioikeus kirjautuneelle käyttäjälle. Käytännössä erottaa kirjautuneen ja kirjautumattoman käyttäjän. |
-|CAN_PERFORM_SEARCH| Käyttäjällä on lupa tehdä hakuja. |
-|CAN_SAVE_EXPERT_SEARCH| Käyttäjällä on lupa tehdä eksperttihakuja. |
-|CAN_REMOVE_NOT_OWNED_EXPERT_SEARCH| Käyttäjä voi poistaa järjestelmästä eksperttihakuja, jotka eivät ole käyttäjän itsensä luomia. |
-|CAN_VIEW_REVISION| Käyttäjä voi yleisesti tarkastella revisioita. |
-|CAN_CREATE_REVISION| Käyttäjä voi yleisesti luoda uusia revisioita. |
-|CAN_EDIT_REVISION| Käyttäjä voi yleisesti muokata revisioita. |
-|CAN_APPROVE_REVISION| Käyttäjä voi yleisesti hyväksyä revisioita. |
-|CAN_FORCE_CLAIM_REVISION| Käyttäjä voi yleisesti ottaa haltuun revisioita. |
-|CAN_FORCE_RELEASE_REVISION| Käyttäjä voi yleisesti vapauttaa revisioita. |
-|CAN_REMOVE_REVISION| Käyttäjä voi yleisesti poistaa revisioita. |
-|CAN_RESTORE_REVISION| Käyttäjä voi yleisesti palauttaa revisioita. |
-|CAN_VIEW_BINDER_PAGES| Käyttäjä voi tarkastella mapituksia. |
-|CAN_EDIT_BINDER_PAGES| Käyttäjä voi muokata mapituksia. |
-|CAN_IMPORT_REVISION| Käyttäjä voi tuoda revisioita järjestelmään. |
-|CAN_EXPORT_REVISION| Käyttäjä voi viedä revisioita järjestelmästä. |
-|CAN_REMOVE_STUDY_VERSIONS| Käyttäjä voi poistaa aineiston versioita. |
-|CAN_VIEW_STUDY_ERRORS| Käyttäjä voi tarkastella aineistovirheitä. |
-|CAN_EDIT_STUDY_ERRORS| Käyttäjä voi muokata aineistovirheitä |
-|CAN_REMOVE_STUDY_ERRORS| Käyttäjä voi poistaa aineistovirheitä |
-|CAN_ADD_ORGANIZATIONS| Käyttäjä voi lisätä järjestöjä. |
-|CAN_VIEW_SETTINGS_PAGE| Käyttäjä voi tarkastella asetukset-välilehteä. |
-|CAN_GENERATE_REPORTS| Käyttäjä voi luoda raportteja järjestelmästä. |
-|CAN_UPLOAD_CONFIGURATIONS| Käyttäjä voi päivittää data-ja gui-konfiguraatioita |
-|CAN_UPLOAD_JSON| Käyttäjä voi päivittää json-tiedostoja. |
-|CAN_VIEW_INDEX_INFO| Käyttäjä voi tarkastella asetusten indeksointi-välilehteä. |
-|CAN_MANUALLY_INDEX_CONTENT| Käyttäjä voi määritellä sisältöä indeksoitavaksi manuaalisesti |
-|CAN_VIEW_API_USERS| Käyttäjä voi tarkastella api-käyttäjiä. |
-|CAN_EDIT_API_USERS| Käyttäjä voi muokata api-käyttäjiä. |
+|hasMinimumPermission| Minimioikeus kirjautuneelle käyttäjälle. Käytännössä erottaa kirjautuneen ja kirjautumattoman käyttäjän. |
+|canPerformSearch| Käyttäjällä on lupa tehdä hakuja. |
+|canSaveExpertSearch| Käyttäjällä on lupa tehdä eksperttihakuja. |
+|canRemoveNotOwnedExpertSearch| Käyttäjä voi poistaa järjestelmästä eksperttihakuja, jotka eivät ole käyttäjän itsensä luomia. |
+|canViewRevision| Käyttäjä voi yleisesti tarkastella revisioita. |
+|canCreateRevision| Käyttäjä voi yleisesti luoda uusia revisioita. |
+|canEditRevision| Käyttäjä voi yleisesti muokata revisioita. |
+|canApproveRevision| Käyttäjä voi yleisesti hyväksyä revisioita. |
+|canForceClaimRevision| Käyttäjä voi yleisesti ottaa haltuun revisioita. |
+|canForceReleaseRevision| Käyttäjä voi yleisesti vapauttaa revisioita. |
+|canRemoveRevision| Käyttäjä voi yleisesti poistaa revisioita. |
+|canRestireRevision| Käyttäjä voi yleisesti palauttaa revisioita. |
+|canViewBinderPages| Käyttäjä voi tarkastella mapituksia. |
+|canEditBinderPages| Käyttäjä voi muokata mapituksia. |
+|canImportRevision| Käyttäjä voi tuoda revisioita järjestelmään. |
+|canExportRevision| Käyttäjä voi viedä revisioita järjestelmästä. |
+|canRemoveStudyRevisions| Käyttäjä voi poistaa aineiston versioita. |
+|canViewStudyErrors| Käyttäjä voi tarkastella aineistovirheitä. |
+|canEditStudyErrors| Käyttäjä voi muokata aineistovirheitä |
+|canRemoveStudyErrors| Käyttäjä voi poistaa aineistovirheitä |
+|canAddOrganizations| Käyttäjä voi lisätä järjestöjä. |
+|canViewSettingsPage| Käyttäjä voi tarkastella asetukset-välilehteä. |
+|canGenerateReports| Käyttäjä voi luoda raportteja järjestelmästä. |
+|canUploadConfigurations| Käyttäjä voi päivittää data-ja gui-konfiguraatioita |
+|canUploadJson| Käyttäjä voi päivittää json-tiedostoja. |
+|canViewIndexInfo| Käyttäjä voi tarkastella asetusten indeksointi-välilehteä. |
+|canManuallyIndexContent| Käyttäjä voi määritellä sisältöä indeksoitavaksi manuaalisesti |
+|canViewAPIUsers| Käyttäjä voi tarkastella api-käyttäjiä. |
+|canEditAPIUsers| Käyttäjä voi muokata api-käyttäjiä. |
 
 
 ## Käyttäjäroolit
@@ -46,8 +46,8 @@ Tietyille käyttäjärooleille on oletuksena annettu tietyt oikeudet. Käyttäj�
 | Rooli          | Oikeudet           |Selite           |
 | :-- | :-- | :-- |
 |UNKNOWN| -- |Tunnistautumaton tai tuntematon käyttäjätyyppi. Ei oikeuksia.|
-|READER|HAS_MINIMUM_PERMISSION<br>CAN_PERFORM_SEARCH<br>CAN_SAVE_EXPERT_SEARCH<br>CAN_VIEW_REVISION<br>CAN_VIEW_SETTINGS_PAGE<br>CAN_GENERATE_REPORTS<br>CAN_VIEW_BINDER_PAGES<br>CAN_VIEW_STUDY_ERRORS<br> | Lukija. Oikeudet revisioiden tarkasteluun, mutta ei muokkaamiseen.|
-|USER|CAN_REMOVE_NOT_OWNED_EXPERT_SEARCH<br>CAN_CREATE_REVISION<br>CAN_EDIT_REVISION<br>CAN_APPROVE_REVISION<br>CAN_FORCE_CLAIM_REVISION<br>CAN_IMPORT_REVISION<br>CAN_EXPORT_REVISION<br>CAN_REMOVE_STUDY_ERRORS<br>CAN_EDIT_BINDER_PAGES<br>CAN_EDIT_STUDY_ERRORS<br>CAN_ADD_ORGANIZATIONS| Peruskäyttäjä. Oikeudet mm. revisioiden luontiin. |
+|READER|hasMinimumPermission<br>canPerformSearch<br>canSaveExpertSearch<br>canViewRevision<br>canViewSettingsPage<br>canGenerateReports<br>canViewBinderPages<br>canViewStudyErrors<br> | Lukija. Oikeudet revisioiden tarkasteluun, mutta ei muokkaamiseen.|
+|USER|canRemoveNotOwnedExpertSearch<br>canCreateRevision<br>canEditRevision<br>canApproveRevision<br>canForceClaimRevision<br>canImportRevision<br>canExportRevision<br>canRemoveStudyErrors<br>canEditBinderPages<br>canEditStudyErrors<br>canAddOrganizations| Peruskäyttäjä. Oikeudet mm. revisioiden luontiin. |
 |TRANSLATOR|--| Samat oikeudet kuin User-roolilla, mutta oletuskieli englanti. |
-|DATA_ADMIN|CAN_FORCE_RELEASE_REVISION<br>CAN_REMOVE_REVISION<br>CAN_RESTORE_REVISION<br>CAN_REMOVE_STUDY_VERSIONS<br>CAN_UPLOAD_CONFIGURATIONS<br>CAN_UPLOAD_JSON<br>CAN_VIEW_INDEX_INFO<br>CAN_MANUALLY_INDEX_CONTENT<br>|Data-administraattori. Oikeudet revisioiden poistamiseen, vapauttamiseen ja palauttamiseen sekä konfiguraatioiden ja json-tiedostojen lisäämiseen ja muokkaamiseen.|
+|DATA_ADMIN|canForceReleaseRevision<br>canRemoveRevision<br>canRestoreRevisionCAN_RESTORE_REVISION<br>CAN_REMOVE_STUDY_VERSIONS<br>CAN_UPLOAD_CONFIGURATIONS<br>CAN_UPLOAD_JSON<br>CAN_VIEW_INDEX_INFO<br>CAN_MANUALLY_INDEX_CONTENT<br>|Data-administraattori. Oikeudet revisioiden poistamiseen, vapauttamiseen ja palauttamiseen sekä konfiguraatioiden ja json-tiedostojen lisäämiseen ja muokkaamiseen.|
 |ADMIN|CAN_VIEW_API_USERS<br>CAN_EDIT_API_USERS| Admin, jolla kaikki mahdolliset oikeudet. Oikeudet hallita api-käyttäjiä. |
