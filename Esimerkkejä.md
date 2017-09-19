@@ -286,14 +286,14 @@ Käytännön esimerkkejä modaalin luonnista/käytöstä löytyy mm. [täältä]
 
 ## Rajoitusten käyttö
 
-# Parent- ja Children-kohteiden käyttö
+### Parent- ja Children-kohteiden käyttö
 
 Parent- ja children-kohteet ovat ainoastaan kontekstia siirtäviä kohteita. Niille ei tule tarkistuksia, vaan ne ainoastaan siirtävät tarkistamiskontekstia ylöspäin tai alaspäin kenttien hierarkiassa.
 
 Esimerkiksi children-kohdetta käytetään, kun halutaan tarkistusten koskevan container- tai referencecontainer-kenttien rivejä. Voidaan siis osoittaa rajoitus ensin tätä parent-container/referencecontainer-kenttää, antaa sille kohteeksi children ja antaa seuraavaksi kohteeksi kentän, joka sijaitsee kyseisen containerin sisällä. Seuraavaksi, kun kohdistetulle kentälle asetetaan tarkistus, tämä tarkistus tehdään containerin jokaisen rivin kohdalla. Parent-kohde toimii samalla ajatuksella, mutta ylöspäin tässä hierarkiassa - containerin sisällä olevasta kentästä voidaan konteksti siirtää itse containeriin.
 
 
-# Language-kohteen käyttö
+### Language-kohteen käyttö
 
 Language-tarkistus siirtää tarkistuksen osoittamaan ainoastaan kohteen arvoksi annettuun kieleen (fi/en/se).
 
