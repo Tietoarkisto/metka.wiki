@@ -303,3 +303,8 @@ Esimerkiksi language-kohdetta voidaan käyttää, jos halutaan varmistaa, että 
 ### Query-kohteen käyttö
 
 Query-tyyppisellä kohteella on tarkoitus hakea eksperttihaun syntaksilla kohteita, joihin rajoitus osoitetaan. Voidaan esimerkiksi antaa rajoitteelle Query-tyyppinen kohde, jolle annetaan arvoksi "+key.configuration.type:STUDY +title:/Otsikko.*/" jolloin kohteeksi saadaan kaikki aineistot, joiden otsikko alkaa sanalla "Otsikko". Tämän jälkeen rajoitteelle voidaan antaa kohteita aivan, kuten aineistoille muutenkin.
+
+
+### Nimetyn rajoitteen käyttö
+
+Nimetyllä rajoitteella voidaan käyttää uudelleen rajoiterakenteita, jotka on jo kerran luotu. Nimettyä rajoitetta käytetään samoin, kuin normaalejakin rajoitteita - voit esimerkiksi luoda uuden nimetyn rajoitteen, joka tarkistaa, että englanninkielinen otsikko on olemassa. Rajoitteen nimeksi tulee esim. "EngTitle". Rajoitteelle annetaan kohteeksi FIELD-tyyppinen kohde, jonka arvoksi tulee "title". Tälle annetaan LANGUAGE-tyyppinen tarkistus, jonka tyyppi on "NOT_EMPTY" ja jonka arvoksi annetaan "en". Tämän jälkeen nimettyä rajoitetta voi kutsua miltä tahansa tasolta rajoitepuussa. Esimerkiksi voit antaa suoraan "APPROVE"-operaatiolle rajoitteen, jonka tyyppi on NAMED ja arvo "EngTitle".
