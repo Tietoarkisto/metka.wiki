@@ -50,4 +50,4 @@ Tietyille käyttäjärooleille on oletuksena annettu tietyt oikeudet. Käyttäj�
 |USER|canRemoveNotOwnedExpertSearch<br>canCreateRevision<br>canEditRevision<br>canApproveRevision<br>canForceClaimRevision<br>canImportRevision<br>canExportRevision<br>canRemoveStudyErrors<br>canEditBinderPages<br>canEditStudyErrors<br>canAddOrganizations| Peruskäyttäjä. Oikeudet mm. revisioiden luontiin. |
 |TRANSLATOR|--| Samat oikeudet kuin User-roolilla, mutta oletuskieli englanti. |
 |DATA_ADMIN|canForceReleaseRevision<br>canRemoveRevision<br>canRestoreRevision<br>canRemoveStudyCersions<br>canUploadConfigurations<br>canUploadJson<br>canViewIndexInfo<br>canManuallyIndexContent<br>|Data-administraattori. Oikeudet revisioiden poistamiseen, vapauttamiseen ja palauttamiseen sekä konfiguraatioiden ja json-tiedostojen lisäämiseen ja muokkaamiseen.|
-|ADMIN|CAN_VIEW_API_USERS<br>CAN_EDIT_API_USERS| Admin, jolla kaikki mahdolliset oikeudet. Oikeudet hallita api-käyttäjiä. |
+|ADMIN|canViewAPIUsers<br>canEditAPIUsers| Admin, jolla kaikki mahdolliset oikeudet. Oikeudet hallita api-käyttäjiä. |
