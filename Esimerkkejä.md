@@ -7,6 +7,7 @@
 5. [Uuden REFERENCECONTAINER-kentän luonti](#uuden-referencecontainer-kentän-luonti)
 6. [Sarjoitusten käyttö](#sarjoitusten-käyttö)
 7. [Uuden modaali-ikkunan luominen ja avaaminen](#uuden-modaali-ikkunan-luominen-ja-avaaminen)
+8. [PARENT- ja CHILDREN-rajotteiden käyttö](#parent--ja-children-kohteiden-käyttö-rajoituksissa)
 
 ## Uuden kentän lisääminen GUI-konfiguraatiosta
 
@@ -282,3 +283,9 @@ define(function (require) {
 Itse modaalin luominen ja avaaminen onnistuu siis 'require'-funktiolla. Modaalin konfiguraation rakenne löytyy [modal.js:stä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/modal.js)
 
 Käytännön esimerkkejä modaalin luonnista/käytöstä löytyy mm. [täältä](https://github.com/Tietoarkisto/metka/blob/master/metka/src/main/webapp/resources/js/modules/custom/buttons/exportDDI.js)
+
+## Parent- ja Children-kohteiden käyttö rajoituksissa
+
+Parent- ja children-kohteet ovat kontekstia siirtäviä kohteita. Niille ei tule tarkistuksia, vaan ne ainoastaan siirtävät tarkistamiskontekstia ylöspäin tai alaspäin kenttien hierarkiassa.
+
+Esimerkiksi children-kohdetta käytetään, kun halutaan tarkistusten koskevan container- tai referencecontainer-kenttien rivejä. Voidaan siis osoittaa rajoitus ensin tätä parent-container/referencecontainer-kenttää, antaa sille kohteeksi children ja antaa seuraavaksi kohteeksi kentän, joka sijaitsee kyseisen containerin sisällä. Seuraavaksi, kun kohdistetulle kentälle asetetaan tarkistus, tämä tarkistus tehdään containerin jokaisen rivin kohdalla. Parent-kohde toimii samalla ajatuksella, mutta ylöspäin tässä hierarkiassa - containerin sisällä olevasta kentästä voidaan konteksti siirtää itse containeriin.
