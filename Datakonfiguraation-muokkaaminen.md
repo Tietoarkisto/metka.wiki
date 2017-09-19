@@ -433,6 +433,8 @@ Käytössä vain CONTAINER - ja REFERENCECONTAINER-tyyppisillä kentillä.
 
 Listaa oikeudet, jotka käyttäjällä tulee olla poistaakseen rivejä kentästä. Oikeudet on lueteltu dokumentissa "käyttäjien oikeudet". On huomioitava, että removePermissions-listaan oikeudet määritellään camelCase-muodossa eli CAN_REMOVE_STUDY_VERSIONS kirjoitetaan muotoon canRemoveStudyVersions.
 
+Mikäli poisto-oikeuksia muutetaan datakonfiguraatiosta, muutokset tulevat voimaan olemassaoleviin revisioihin.
+
 ### Kaksisuuntainen *(bidirectional)*
 
 Käytössä vain REFERENCECONTAINER-tyyppisellä kentällä.
