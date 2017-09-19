@@ -694,6 +694,29 @@ Tämän jälkeen kentällä kentta1 tulisi olla kaksi tarkistusta, sekä alunper
 
 Tämän jälkeen voidaan tehdä rajoite jonka mukaan kentta2 pitää olla tyhjä, mikäli kentta1 ei ole tyhjä. Käytännössä tämä tarkoittaa sitä että sama toistetaan kentta2:lle, ainoana muutoksena se, että operaation kohdelistaan valitaan "Kohteen sisältö"-kohtaan kentta2 ja tämän vaatimusta rajoittavien kohteiden "Kohteen sisältö"-kohtaan valitaan kentta1 (eli kenttäarvot vaihdetaan toisin päin).
 
+### Parent- ja Children-kohteiden käyttö
+
+Parent- ja children-kohteet ovat ainoastaan kontekstia siirtäviä kohteita. Niille ei tule tarkistuksia, vaan ne ainoastaan siirtävät tarkistamiskontekstia ylöspäin tai alaspäin kenttien hierarkiassa.
+
+Esimerkiksi children-kohdetta käytetään, kun halutaan tarkistusten koskevan container- tai referencecontainer-kenttien rivejä. Voidaan siis osoittaa rajoitus ensin tätä parent-container/referencecontainer-kenttää, antaa sille kohteeksi children ja antaa seuraavaksi kohteeksi kentän, joka sijaitsee kyseisen containerin sisällä. Seuraavaksi, kun kohdistetulle kentälle asetetaan tarkistus, tämä tarkistus tehdään containerin jokaisen rivin kohdalla. Parent-kohde toimii samalla ajatuksella, mutta ylöspäin tässä hierarkiassa - containerin sisällä olevasta kentästä voidaan konteksti siirtää itse containeriin.
+
+
+### Language-kohteen käyttö
+
+Language-tyyppisellä kohteella on tarkoitus siirtää tarkistuksen osoittamaan ainoastaan kohteen arvoksi annettuun kieleen (fi/en/se).
+
+Esimerkiksi language-kohdetta voidaan käyttää, jos halutaan varmistaa, että englanninkielinen otsikko on asetettu. Tällöin valitaan ensin kohteeksi title-kenttä FIELD-kohteella ja lisätään sille LANGUAGE-kohteen tyyppinen tarkistus ja sille tarkistuksen tyypiksi NOT_EMPTY. Tarkistuksen kohteen sisällöksi annetaan "en".
+
+
+### Query-kohteen käyttö
+
+Query-tyyppisellä kohteella on tarkoitus hakea eksperttihaun syntaksilla kohteita, joihin rajoitus osoitetaan. Voidaan esimerkiksi antaa rajoitteelle Query-tyyppinen kohde, jolle annetaan arvoksi "+key.configuration.type:STUDY +title:/Otsikko.*/" jolloin kohteeksi saadaan kaikki aineistot, joiden otsikko alkaa sanalla "Otsikko". Tämän jälkeen rajoitteelle voidaan antaa kohteita aivan, kuten aineistoille muutenkin.
+
+
+### Nimetyn rajoitteen käyttö
+
+Nimetyllä rajoitteella voidaan käyttää uudelleen rajoiterakenteita, jotka on jo kerran luotu. Nimettyä rajoitetta käytetään samoin, kuin normaalejakin rajoitteita - voit esimerkiksi luoda uuden nimetyn rajoitteen, joka tarkistaa, että englanninkielinen otsikko on olemassa. Rajoitteen nimeksi tulee esim. "EngTitle". Rajoitteelle annetaan kohteeksi FIELD-tyyppinen kohde, jonka arvoksi tulee "title". Tälle annetaan LANGUAGE-tyyppinen tarkistus, jonka tyyppi on NOT_EMPTY ja jonka arvoksi annetaan "en". Tämän jälkeen nimettyä rajoitetta voi kutsua miltä tahansa tasolta rajoitepuussa. Esimerkiksi voit antaa suoraan APPROVE-operaatiolle rajoitteen, jonka tyyppi on NAMED ja arvo "EngTitle".
+
 ## Sarjoitukset
 
 Sarjoitusten näkymät ovat samat kuin rajoituksissa, mutta sarjoitukset tekevät rajoituksen sijaan suoritetun operaation kaikille sen kohteille. Esimerkiksi aineistoa tallennettaessa voidaan tallennusoperaatio ohjata aineiston muuttujille. Tämän takia on huomioitavaa, että sarjoituksen lopullisen kohteen on osoitettava revisioitavaan objektiin.
