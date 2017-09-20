@@ -119,7 +119,7 @@ Content-objekti on Container-tyyppinen. Container-tyypin uml-kaavio löytyy uml_
 | columns | numero  | 1 | Käytössä vain COLUMN-tyyppisissä Containereissa. Kenttään merkitään Containerin sisältävän rivien (ROW) sarakkeiden määrä. Maksimimäärä on 4 ja minimi 1. |
 | required | boolean | false | Käytössä vain CELL-tyyppisillä Containereilla. Mikäli required-kenttä on true, merkitään kenttään asteriski joka ilmaisee tiedon pakollisuutta. Huomioitavaa on, että tämä koskee vain käyttöliittymän näkymää, eikä tee kenttää pakolliseksi. Kenttien tarkistukset konfiguroidaan erikseen datakonfiguraation rajoitteissa. |
 | colspan | numero | 1 | Käytössä vain CELL-tyyppisillä Containereilla. Colspan-kenttä määrittää CELL-kentän leveyden. |
-| permissions | taulukko (enumeraatio[(Permission)](./Kayttajien_oikeudet.md.html)) |  | Lista permission-enumeraatioita jotka käyttäjän roolilla tulee olla että kyseinen Container näytetään käyttöliittymässä. Mikäli lista on tyhjä, näytetään Container kaikille käyttäjille. |
+| permissions | taulukko (enumeraatio[(Permission)](https://github.com/Tietoarkisto/metka/wiki/käyttäjien-oikeudet)) |  | Lista permission-enumeraatioita jotka käyttäjän roolilla tulee olla että kyseinen Container näytetään käyttöliittymässä. Mikäli lista on tyhjä, näytetään Container kaikille käyttäjille. |
 | field | objekti [(FieldDescription)](#fielddescription) |  | Käytössä vain CELL-tyyppisillä Containereilla. Määrittelee kentän ominaisuudet. |
 | button | objekti [(Button)](#button) |  | Sisältää objektin sisällä olevat painikkeet |
 | content | taulukko [(Container)](#container) |  | Käytössä vain TAB- ja SECTION-tyyppisillä Containereilla. Tähän kenttään merkitään objektin sisällä olevat Containerit.  |
