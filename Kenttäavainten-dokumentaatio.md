@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|:--|:--|
 | <sub>Mappinumero</sub> | <sub>binderid <a name='binderid'></a></sub> |   | <sub>binderid</sub> | <sub>INTEGER</sub> | <sub>[Kentän arvo](#kentän_arvo)</sub> |   |
 | <sub>Aineistonumero</sub> | <sub>studyid <a name='studyid'></a></sub> |   | <sub>studyid</sub> | <sub>SELECTION</sub> |   | tyyppi on REFERENCE, arvot referenssissä study_id_ref |
-| <sub>Aineiston nimi</sub> | <sub>studytitle <a name='studytitle'></a></sub> |   | <sub>studytitle (haettavissa subqueryllä)</sub> | <sub>REFERENCE</sub> | <sub>[Subquery](#subquery)</sub> |   |
+| <sub>Aineiston nimi</sub> | <sub>studytitle <a name='studytitle'></a></sub> |   | <sub>haettavissa subqueryllä</sub> | <sub>REFERENCE</sub> | <sub>[Subquery](#subquery)</sub> |   |
 | <sub>Kuvaus</sub> | <sub>description <a name='description'></a></sub> |   | <sub>description</sub> | <sub>STRING</sub> | <sub>[Kentän arvo](#kentän_arvo)</sub> |   |
 
 
