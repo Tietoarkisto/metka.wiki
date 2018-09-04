@@ -24,7 +24,7 @@ Poikkeavat muodot kuten DialogTitle käydään läpi niiden omissa selitteissä.
 
 ---
 
-### GUI-konfiguraatio
+### GUI-konfiguraation juurielementit
 <sub>fi.uta.fsd.metka.model.guiconfiguration.GUIConfiguration</sub>
 
 | Avain          | Tyyppi           | Selite     |
@@ -32,7 +32,7 @@ Poikkeavat muodot kuten DialogTitle käydään läpi niiden omissa selitteissä.
 | key            | objekti [(ConfigurationKey)](#configurationkey) |  Konfiguraation yksilöivä kenttä joka sisältää konfiguraatioavaimen ja version. |
 | fieldTitles    | avain-arvolista (merkkijono):[(FieldTitle)](#fieldtitle) | Objekti sisältää kenttien otsikot niille kentille, joita ei voida erikseen määritellä content-objektin sisältä. Objektin sisältämät avaimet viittaavat niiden kenttien avaimiin, joille kukin otsikko halutaan antaa. |
 | content    | taulukko [(Container)](#container) | Näkymän varsinainen sisältö |
-| buttons    | taulukko [(Button)](#button) | Näkymän sisältämät painikkeet, jotka ovat sijoitettuna sivun alalaitaan. Nämä painikkeet liittyvät  |
+| buttons    | taulukko [(Button)](#button) | Näkymän sisältämät painikkeet, jotka ovat sijoitettuna sivun alalaitaan. |
 | subfieldConfiguration            | avain-arvolista (merkkijono): [(Container)](#container)               | Sisältää CELL-tyyppisiä Container-objekteja joilla voidaan yliajaa alikenttien ominaisuuksia. Subfieldconfiguration-objektin sisältämien avainten tulee FieldTitle-tyypin tavoin olla sama kuin halutun kentän "key"-arvo. |   
 
 ### ConfigurationKey
@@ -128,6 +128,167 @@ Content-objekti on Container-tyyppinen. Container-tyypin uml-kaavio löytyy uml_
 | subfieldConfiguration | avain-arvolista (merkkijono):[(Container)](#container) |  | Objekti jolla voidaan yliajaa kenttien konfiguraatioita. Kaikki sisällytetyt objektit tulee olla CELL-tyyppisiä. Objektin avain tulee FieldTitle-tyypin tavoin olla sama kuin halutun kentän "key"-arvo |
 | hideButtons | boolean | false | Käytössä vain TAB-tyyppisillä Containereilla. Välilehden sisältämät painikkeet (alalaidassa) piilotetaan mikäli arvo on true. |
 | horizontal | boolean | false | Mikäli arvo on true, näytetään kentän otsikko syötelaatikon vieressä. |
+
+Esimerkki Container-objektista:
+```
+{
+    "key": {
+        "type": "STUDY",
+        "version": 1
+    },
+    "content": [
+        {
+            "id": null,
+            "type": "TAB",
+            "permissions": [],
+            "&title": {
+                "default": "Perustiedot"
+            },
+            "hidden": false,
+            "readOnly": null,
+            "content": [
+                {
+                    "id": null,
+                    "type": "COLUMN",
+                    "permissions": [],
+                    "&title": null,
+                    "hidden": false,
+                    "readOnly": null,
+                    "columns": 1,
+                    "rows": [
+                        {
+                            "id": null,
+                            "type": "ROW",
+                            "permissions": [],
+                            "&title": null,
+                            "hidden": false,
+                            "readOnly": null,
+                            "cells": [
+                                {
+                                    "id": null,
+                                    "type": "CELL",
+                                    "permissions": [],
+                                    "&title": {
+                                        "default": "Aineiston nimi"
+                                    },
+                                    "hidden": false,
+                                    "readOnly": null,
+                                    "required": true,
+                                    "contentType": "FIELD",
+                                    "important": false,
+                                    "horizontal": false,
+                                    "field": {
+                                        "key": "title",
+                                        "displayType": null,
+                                        "multiline": false,
+                                        "multichoice": false,
+                                        "columnFields": [],
+                                        "disableRemoval": false,
+                                        "dialogTitle": null,
+                                        "rowsPerPage": null,
+                                        "showSaveInfo": false,
+                                        "displayHeader": true,
+                                        "showReferenceValue": false,
+                                        "showReferenceType": false,
+                                        "showReferenceSaveInfo": false,
+                                        "showReferenceApproveInfo": [],
+                                        "showReferenceState": false,
+                                        "showRowAmount": false,
+                                        "allowDownload": false
+                                    },
+                                    "subfieldConfiguration": {},
+                                    "colspan": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+            ],
+            "hidePageButtons": false
+        },
+    ],
+    "buttons": [
+        {
+            "type": "SAVE",
+            "customHandler": null,
+            "&title": {
+                "default": "Tallenna"
+            },
+            "isHandledByUser": null,
+            "isHandler": true,
+            "hasHandler": null,
+            "permissions": [
+                "canEditRevision"
+            ],
+            "states": [
+                "DRAFT"
+            ]
+        },
+        {
+            "type": "APPROVE",
+            "customHandler": null,
+            "&title": {
+                "default": "Hyväksy"
+            },
+            "isHandledByUser": null,
+            "isHandler": true,
+            "hasHandler": null,
+            "permissions": [
+                "canApproveRevision"
+            ],
+            "states": [
+                "DRAFT"
+            ]
+        },
+        {
+            "type": "REMOVE",
+            "customHandler": null,
+            "&title": {
+                "default": "Poista"
+            },
+            "isHandledByUser": null,
+            "isHandler": true,
+            "hasHandler": null,
+            "permissions": [
+                "canRemoveRevision"
+            ],
+            "states": [
+                "APPROVED",
+                "DRAFT"
+            ]
+        },
+    ],
+    "fieldTitles": {
+        "affiliation": {
+            "key": "affiliation",
+            "&title": {
+                "default": "Taustaorganisaatio"
+            }
+        },
+        "agency": {
+            "key": "agency",
+            "&title": {
+                "default": "Yksikkö"
+            }
+        },
+        "agencyabbr": {
+            "key": "agencyabbr",
+            "&title": {
+                "default": "Yksikön lyhenne"
+            }
+        },
+    },
+    "dialogTitles": {
+        "notes": {
+            "key": "notes",
+            "&ADD": {
+                "default": "Lisää huomautus"
+            }
+        }
+    },
+    "subfieldConfiguration": {}
+}
+```
 
 Kuten selitteistä käy ilmi, riippuu Containerin tyypistä, mille avaimelle sen alikentät merkitään. Nämä on vielä selvennyksen vuoksi merkitty ContainerType-enumeraation selvityksessä.
 

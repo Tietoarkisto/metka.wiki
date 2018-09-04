@@ -234,16 +234,18 @@ SUBLIST-listalle voi antaa vakioarvon ja vapaatekstivalinnan samoin kuin VALUE-t
 
 Tässä esimerkissä käydään läpi REFERENCE-tyyppisen valintalistan lisääminen aineistolle siten, että referenssi viittaa julkaisuihin. Tällöin mahdollistetaan haluttuun julkaisuun viittaaminen aineistolle.
 
+On huomioitava, että viittauskenttään valittava avain on luotava ennen kuin sen voi valita listasta. Tässä tapauksessa viittauskenttä on nimeltään “esimerkki_julkaisu_ref” joka on tyypiltään REVISIONABLE ja osoittaa PUBLICATION-revision publicationid-kenttään.
+
+![](./images/datakonfiguraation-muokkaaminen/valintalistat-esimerkkeja-10.png)
+
 Aloita samaan tapaan kuin VALUE-kentän luonnissa, ladaten konfiguraatiotiedosto ja avaamalla se editorissa.
  Syötä valintalistallesi haluamasi kenttäavain kohtaan “Avain”. Esimerkissä käytämme avainta “esimerkki_julkaisu_lista”. Valitse Tyyppi-kenttään arvo REFERENCE. Mikäli haluat mahdollistaa tyhjän valinnan, valitse “Lisää tyhjä valinta”.
 
-Viittaus-kenttään valitaan halutun viittauksen avain.  On huomioitava, että viittaus on luotava ennen kuin sen voi valita listasta. Tässä tapauksessa viittauskenttä on nimeltään “esimerkki_julkaisu_ref” joka on tyypiltään REVISIONABLE ja osoittaa PUBLICATION-revision publicationid-kenttään.
+Viittaus-kenttään valitaan halutun viittauksen avain.
 
 Uuden kentän lisääminen on selitetty tarkemmin kohdassa “Kentät”.
 
 ![](./images/datakonfiguraation-muokkaaminen/valintalistat-esimerkkeja-9.png)
-
-![](./images/datakonfiguraation-muokkaaminen/valintalistat-esimerkkeja-10.png)
 
 REFERENCE-listalle voi antaa vakioarvon ja vapaatekstivalinnan samoin kuin VALUE-tyyppiselle listalle.
 
@@ -252,6 +254,9 @@ REFERENCE-listalle voi antaa vakioarvon ja vapaatekstivalinnan samoin kuin VALUE
 
 
 Tämä esimerkki pohjaa esimerkissä "VALUE-tyyppisen valintalistan luonti" luotuun valintalistaan.
+
+Vapaatekstiarvojen tallennukseen tarvitaan uniikki vapaatekstikenttä, jonka luominen on selitetty kohdassa
+[Vapaatekstikentän luominen valintalistan vapaatekstiarvolle](#vapaatekstikent%C3%A4n-luominen-valintalistan-vapaatekstiarvolle)
 
 Kun halutut arvot on lisätty, voi vapaatekstivalinnat-kenttään lisätä halutut arvot, jolle lisätään tekstimuotoinen tarkennuskenttä “Vapaatekstivalinnat”-kohdan “Lisää”-napista.
 
@@ -265,7 +270,7 @@ Konfiguraatioon avautuu uusi modaali-ikkuna:
 
 ![](./images/datakonfiguraation-muokkaaminen/valintalistat-esimerkkeja-5.png)
 
-Kun vapaatekstiarvo tai -arvot on lisätty, tulee vapaateksiarvon tallennukseen valita uniikki kenttä. On huomioitava, että kenttä on luotava konfiguraatioon ennen kuin sen voi valita listasta. Tässä vaiheessa kenttä “testilista_text” on jo tehty, ja se on valittu vapaatekstikentäksi. Vapaatekstikentän luominen on selitetty tarkemmin "Kentät"-osion esimerkeissä.
+Kun vapaatekstiarvo tai -arvot on lisätty, tulee vapaateksiarvon tallennukseen valita uniikki kenttä. On huomioitava, että kenttä on luotava konfiguraatioon ennen kuin sen voi valita listasta. Tässä vaiheessa kenttä “testilista_text” on jo tehty, ja se on valittu vapaatekstikentäksi.
 
 ## Viittaukset
 
@@ -280,7 +285,7 @@ Viittauksia käytetään kun halutaan tallentaa tietoa viitaten revisioon itseen
 
 *Revisionable-tyyppisen viittauksen muokkausikkuna*
 
-REVISIONABLE-ja REVISION-tyyppisten viittausten muokattavat kentät ovat samat: Viittausavain on kyseisen kentän identifioiva nimi, viittaustyyppi on yksi alla määritellyistä viittaustyypeistä, viittauksen kohteeseen määritellään, minkä tyyppiseen konfiguraatioon viitataan (STUDY,SERIES tai vastaava). Polku tekstiin on viitattasta entiteetistä haluttu kentän nimi. Mikäli 'vain hyväksytyt'-valinta on tehty, hakee järjestelmä viittaukset vain hyväksytyille entiteeteille, ja mikäli 'ohita poistetut' on valittu, järjestelmä jättää poistetuksi merkityt entiteetit huomiotta viittausten hakemisessa.
+REVISIONABLE-ja REVISION-tyyppisten viittausten muokattavat kentät ovat samat: Viittausavain on kyseisen viittausobjektin identifioiva nimi, viittaustyyppi on yksi alla määritellyistä viittaustyypeistä, viittauksen kohteeseen määritellään, minkä tyyppiseen konfiguraatioon viitataan (STUDY,SERIES tai vastaava). Polku tekstiin on viitattasta entiteetistä haluttu kentän nimi. Mikäli 'vain hyväksytyt'-valinta on tehty, hakee järjestelmä viittaukset vain hyväksytyille entiteeteille, ja mikäli 'ohita poistetut' on valittu, järjestelmä jättää poistetuksi merkityt entiteetit huomiotta viittausten hakemisessa.
 DEPENDENCY- ja JSON-tyyppisten viittausten muokattavat kentät ovat muutoin samat kuin REVISIONABLE-tai REVISION-viittausten, ilman valintoja hyväksytyille tai poistetuille.
 
 ### Viittausavain *(key)*
@@ -632,7 +637,7 @@ Tämän jälkeen lisätään uusi elementti kohdelistaan. Tämä tehdään paina
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-1.png)
 
-Kohteen tarkistukset-kohtaan lisätään tämän jälkeen uusi elementti "lisää"-painikkeesta. "Vaatimuksen tyyppi"-kenttään valitaan NOT_EMPTY, "Vaatimuksen kohteen tyyppi"-kenttään valitaan VALUE ja "Vaatimuksen kohteen sisältö"-kenttään säännöllinen lauseke "^(\d)+$" (vain yksi tai useampi numero).
+Kohteen tarkistukset-kohtaan lisätään tämän jälkeen uusi elementti "lisää"-painikkeesta. "Vaatimuksen tyyppi"-kenttään valitaan REGEX, "Vaatimuksen kohteen tyyppi"-kenttään valitaan VALUE ja "Vaatimuksen kohteen sisältö"-kenttään säännöllinen lauseke "^(\d)+$" (vain yksi tai useampi numero).
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-3.png)
 
