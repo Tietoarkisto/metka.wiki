@@ -41,7 +41,7 @@ Poikkeavat muodot kuten DialogTitle käydään läpi niiden omissa selitteissä.
 | Avain          | Tyyppi           | Selite     |
 | :------------- | :-------------   |:-------------|
 | type            | enumeraatio [(ConfigurationType)](#configurationtype) | Konfiguraation tyyppi. Määrittää mihin revisioitavaan objektiin vaikutetaan.  |
-| version    | numero | Konfiguraation versio. Uudet revisiot tämän konfiguraatiotyypin elementeille luodaan aina uusimmalla versiolla. |
+| version    | numero | Konfiguraation versio. Uudet revisiot tämän konfiguraatiotyypin elementeille luodaan aina uusimmalla versiolla. Konfiguraatioiden versioinnissa kannattaa huomioida, että uusi revisio luodaan käyttäen uusinta konfiguraatioversiota joka revisiotyypille on tehty. |
 
 ## ConfigurationType
 <sub>fi.uta.fsd.metka.enums.ConfigurationType</sub>

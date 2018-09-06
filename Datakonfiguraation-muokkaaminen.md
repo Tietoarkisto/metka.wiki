@@ -100,7 +100,7 @@ Type-kenttä viittaa konfiguraation tyyppiin, jotka ovat Aineisto, Julkaisu, Sar
 ### Version *(key.version)*
 
 Version-kenttä viittaa editoitavan konfiguraation versionumeroon. Mikäli halutaan  luoda uusi versio konfiguraatiosta, voidaan versionumeroa kasvattaa tässä kentässä.
-Konfiguraatioiden versioinnissa kannattaa huomioida, että kun luodaan uusi revisio luodaan käyttäen uusinta konfiguraatioversiota joka revisiotyypille on tehty.
+Konfiguraatioiden versioinnissa kannattaa huomioida, että uusi revisio luodaan käyttäen uusinta konfiguraatioversiota joka revisiotyypille on tehty.
 
 ### ID-kenttä *(displayType)*
 
