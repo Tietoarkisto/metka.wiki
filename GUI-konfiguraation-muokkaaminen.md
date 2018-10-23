@@ -319,7 +319,7 @@ Selitteissä viitattavat tietotyypit tarkoittavat kentän tyyppiä datakonfigura
 | multiline|  boolean| false | Asettaa kentän moniriviseksi. Voidaan käyttää esimerkiksi STRING-tyyppisissä kentissä isomman tekstilaatikon näyttämiseksi. |
 | disableRemoval|  boolean  |false| Mikäli arvoksi asetetaan true, piilotetaan CONTAINER- tai REFERENCECONTAINER-tyyppisen solun riveiltä poistopainike.|
 | showSaveInfo| boolean| false | Mikäli arvo on true, näyttää CONTAINER-tyyppisen kentän viimeisemmän tallennusajan ja tallentajan. |
-| showReferenceValue | boolean| false | Käytettävissä vain REFERENCECONTAINER-tyyppisillä kentillä. Mikäli arvo on true, näyttää viitatun referenssin 'valuePath'-kentässä viitatun arvon näkymässä. Viittauksen ollessa tyyppiä REVISIONABLE, näyttää viitatun revisionablen avaimen (id-no -yhdistelmä). |
+| showReferenceValue | boolean| false | Käytettävissä vain REFERENCECONTAINER-tyyppisillä kentillä. Mikäli arvo on true, näyttää viitatun referenssin 'valuePath'-kentässä viitatun arvon näkymässä. Viittauksen ollessa tyyppiä REVISIONABLE, näyttää viitatun revisionablen avaimen id-osan. |
 | showReferenceType| boolean| false | Mikäli arvo on true, näyttää viitatun revision tyypin. |
 | displayHeader|  boolean |true| Käytettävissä vain kentillä joiden tietotyyppi on  CONTAINER. Mikäli arvo on true, kolumnien otsikot näytetään ylimmällä rivillä. |
 | dialogTitle|  objekti [(DialogTitle)](#dialogtitle)|| Käytettävissä vain kentillä joiden tietotyyppi on CONTAINER tai REFERENCECONTAINER. Tästä objektista haetaan ensimmäisenä otsikko näytettävälle modaali-ikkunalle. Mikäli haettu avain ei löydy tältä tasolta, etsii järjestelmä vastaavaa avainta gui-konfiguraation juuresta avaimella dialogTitle.  |
