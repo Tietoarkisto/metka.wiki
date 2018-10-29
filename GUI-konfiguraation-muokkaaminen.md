@@ -112,7 +112,7 @@ Content-objekti on Container-tyyppinen. Container-tyypin uml-kaavio löytyy uml_
 | id | merkkijono |  | Käytössä vain CELL-tyyppisellä Containerilla. Id on valinnainen tekstikenttä joka annetaan id-attribuutiksi tämän containerin ympäröivälle html-elementille.  |
 | type | enumeraatio [(ContainerType)](#containertype) |  | Enumeroitu objektin tyyppi. Tyypit ovat hierarkisessa järjestyksessä siten, että ylemmällä tasolla oleva voi sisältää vain sen alla olevia tyyppejä. Tyyppien suhteet on selitetty tarkemmin kohdassa ContainerType. |
 | &title | objekti [(TranslationObject)](#translationobject) |  | Otsikko joka näytetään käyttöliittymässä tämän Containerin kohdalla. |
-| hidden | boolean | false | Mikäli arvo on true, tätä Containeria ei oletusarvoisesti näytetä käyttöliittymässä. |
+| hidden | boolean | false | Mikäli arvo on true, tätä Containeria ei näytetä käyttöliittymässä. |
 | readOnly | boolean | null | Mikäli arvo on true, ei Containerin sisältöä voi muokata. Mikäli arvo on null, ei tällä kentällä ole vaikutusta. Vain arvoilla true tai null on merkitystä, joten arvolla false ei voi pakottaa kenttää muokattavaksi.  |
 | important | boolean | false | Käytössä vain CELL- ja SECTION-tyyppisissä Containereissa. Mikäli arvo on true, kenttä näytetään korostettuna käyttöliittymässä. |
 | defaultState | enumeraatio ("OPEN"&#124;"CLOSED") | "CLOSED" | Käytössä vain SECTION-tyyppisillä Containereilla. Mikäli arvo on "OPEN", näytetään ryhmä avonaisena, muutoin ryhmä näytetään suljettuna siten, että sen otsikkoa klikatessa ryhmä aukeaa paljastaen ryhmän sisältämät rivit. |
