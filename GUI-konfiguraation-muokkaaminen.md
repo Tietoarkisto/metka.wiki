@@ -123,6 +123,7 @@ Content-objekti on Container-tyyppinen. Container-tyypin uml-kaavio löytyy uml_
 | field | objekti [(FieldDescription)](#fielddescription) |  | Käytössä vain CELL-tyyppisillä Containereilla. Määrittelee kentän ominaisuudet. |
 | button | objekti [(Button)](#button) |  | Sisältää objektin sisällä olevat painikkeet |
 | content | taulukko [(Container)](#container) |  | Käytössä vain TAB- ja SECTION-tyyppisillä Containereilla. Tähän kenttään merkitään objektin sisällä olevat Containerit.  |
+| contentType | enum |  | Käytössä vain CELL-tyyppisillä Containereilla. Informoi UI:ta kuinka CELL:iä käsitellään. FIELD-arvoa käytetään esittämään datakonfiguraatiossa kuvatut kentät ja niiden kuvaukset. BUTTON-arvo sallii painikkeiden sijoittamisen muiden UI-komponenttien joukkoon.  |
 | rows | taulukko [(Container)](#container) |  | Käytössä vain COLUMN-tyyppisillä  Containereilla. Tähän taulukkoon merkataan Containerin sisältämät ROW-tyyppiset Containerit. |
 | cells | taulukko [(Container)](#container) |  |  Mikäli Containerin tyyppi on ROW , tähän taulukkoon merkataan sen sisältämät CELL-tyyppiset Containerit. |
 | subfieldConfiguration | avain-arvolista (merkkijono):[(Container)](#container) |  | Objekti jolla voidaan yliajaa kenttien konfiguraatioita. Kaikki sisällytetyt objektit tulee olla CELL-tyyppisiä. Objektin avain tulee FieldTitle-tyypin tavoin olla sama kuin halutun kentän "key"-arvo |
@@ -319,6 +320,9 @@ Selitteissä viitattavat tietotyypit tarkoittavat kentän tyyppiä datakonfigura
 | multiline|  boolean| false | Asettaa kentän moniriviseksi. Voidaan käyttää esimerkiksi STRING-tyyppisissä kentissä isomman tekstilaatikon näyttämiseksi. |
 | disableRemoval|  boolean  |false| Mikäli arvoksi asetetaan true, piilotetaan CONTAINER- tai REFERENCECONTAINER-tyyppisen solun riveiltä poistopainike.|
 | showSaveInfo| boolean| false | Mikäli arvo on true, näyttää CONTAINER-tyyppisen kentän viimeisemmän tallennusajan ja tallentajan. |
+| showRowAmount| boolean| false | Mikäli arvo on true, näytetään sivulla olevan taulukon rivien lukumäärä. |
+| multichoice | boolean| false | Sallii käyttäjän valita useamman arvon alasvetovalikosta tai valintalistasta. |
+| allowDownload | boolean| false | Mikäli arvo on true, sivulla olevan hakutulososion yhteydessä näytetään Lataa-painike, josta voi ladata hakutulokset JSON-muodossa. |
 | showReferenceValue | boolean| false | Käytettävissä vain REFERENCECONTAINER-tyyppisillä kentillä. Mikäli arvo on true, näyttää viitatun referenssin 'valuePath'-kentässä viitatun arvon näkymässä. Viittauksen ollessa tyyppiä REVISIONABLE, näyttää viitatun revisionablen avaimen id-osan. |
 | showReferenceType| boolean| false | Mikäli arvo on true, näyttää viitatun revision tyypin. |
 | displayHeader|  boolean |true| Käytettävissä vain kentillä joiden tietotyyppi on  CONTAINER. Mikäli arvo on true, kolumnien otsikot näytetään ylimmällä rivillä. |
