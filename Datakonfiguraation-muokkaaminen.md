@@ -607,7 +607,9 @@ Nimetyt rajoitteet ovat rajoitteissa ja sarjoituksissa käytettäviä erikoisken
 
 Tämä esimerkki pätee tilanteeseen, jossa halutaan tarkistaa että kenttä (tekstikenttä, numeerinen kenttä tai valintalistan arvon saava kenttä) ei ole tyhjä.
 
-Esimerkissä tilanne havainnollistetaan luomalla rajoite jolla pakotetaan kenttä "myfield" pakolliseksi ennen hyväksyntää. Tällöin luodaan rajoite seuraavaan tapaan:
+Esimerkissä tilanne havainnollistetaan luomalla rajoite, jolla pakotetaan kenttä "myfield" pakolliseksi ennen hyväksyntää. Ennen rajoitteen luomista pitää "myfield"-kenttä lisätä konfiguraation "Kentät" -välilehdeltä ja antaa sille kenttätyyppi sekä halutut atribuutit.
+
+Rajoite luodaan seuraavaan tapaan:
 
 Luodaan ensin Rajoitteet-listaan uusi operaatio APPROVE "lisää"-painikkeesta tai klikkaamalla olemassaolevaa APPROVE-operaatiota.
 
@@ -625,9 +627,9 @@ Tämän jälkeen revisiota ei voida hyväksyä ennen kuin kenttään "myfield" o
 
 #### Esimerkki kentän arvon tarkastamisesta
 
-Tämä esimerkki pätee tilanteeseen, jossa halutaan tarkistaa mikäli kenttä sisältää tietyn arvon tai vastaa tiettyä muotoa (esimerkiksi tiettyä valintalistan arvoa, tai että tekstikentän syöte on pätevä versionumero)
+Tämä esimerkki pätee tilanteeseen, jossa halutaan tarkistaa mikäli kenttä sisältää tietyn arvon tai vastaa tiettyä muotoa (esimerkiksi tiettyä valintalistan arvoa, tai että tekstikentän syöte on pätevä versionumero).
 
-Esimerkissä 1 tilanne havainnollistetaan luomalla rajoite jolla pakotetaan kentän "myfield" arvo sisältämään vain numeerisia arvoja revision hyväksyntävaiheessa.
+Esimerkissä tilanne havainnollistetaan luomalla rajoite, jolla pakotetaan kentän "myfield" arvo sisältämään vain numeerisia arvoja revision hyväksyntävaiheessa. Ennen rajoitteen luomista pitää "myfield"-kenttä lisätä konfiguraation "Kentät" -välilehdeltä ja antaa sille kenttätyyppi sekä halutut atribuutit.
 
 Luodaan ensin Rajoitteet-listaan uusi operaatio APPROVE "lisää"-painikkeesta tai klikkaamalla olemassaolevaa APPROVE-operaatiota.
 
@@ -647,9 +649,11 @@ Tämän jälkeen revisiota ei voida hyväksyä ennen kuin kentässä "myfield" o
 
 Tämä esimerkki pätee tilanteeseen, jossa halutaan että tietty kentän arvo aiheuttaa tarkistuksia muille kentille. Tällöin kentän tarkistukselle määritetään omat rajoitteet.
 
-Esimerkki havainnollistaa tilanteen siten, että vaaditaan revisiota hyväksyessä arvo kahdesta kentästä kumpaan tahansa ("kentta1" ja "kentta2"). Tämä tapahtuu käytännössä siten, että tarkistetaan onko kentta2-kenttä tyhjä, ja mikäli on, ei kentta1 saa olla tyhjä. Samoin tehdään rajoite jossa tarkistetaan onko kentta1-kenttä tyhjä, ja mikäli on, ei kenttä2 saa olla tyhjä.
+Esimerkki havainnollistaa tilanteen siten, että vaaditaan revisiota hyväksyessä arvo kahdesta kentästä kumpaan tahansa ("kentta1" ja "kentta2"). Tämä tapahtuu käytännössä siten, että tarkistetaan onko "kentta2" -kenttä tyhjä, ja mikäli on, ei "kentta1" saa olla tyhjä. Samoin tehdään rajoite jossa tarkistetaan onko "kentta1" -kenttä tyhjä, ja mikäli on, ei "kenttä2" saa olla tyhjä.
 
-Ensin tehdään rajoite jonka mukaan kentta1 ei saa olla tyhjä mikäli kentta2 on tyhjä.
+Ennen rajoitteen luomista pitää kentät "kentta1" ja "kentta2" lisätä konfiguraation "Kentät" -välilehdeltä ja antaa niille kenttätyyppi sekä halutut atribuutit.
+
+Ensin tehdään rajoite jonka mukaan "kentta1" ei saa olla tyhjä mikäli "kentta2" on tyhjä.
 
 Luodaan ensin Rajoitteet-listaan uusi operaatio APPROVE "lisää"-painikkeesta tai klikkaamalla olemassaolevaa APPROVE-operaatiota.
 
@@ -659,15 +663,15 @@ Tämän jälkeen lisätään uusi elementti kohdelistaan. Tämä tehdään paina
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-4.png)
 
-Lisätään kentta1:lle "kohteen tarkistukset"-kohtaan uusi elementti. Valitaan "Vaatimuksen tyyppi"-kohtaan NOT_EMPTY ja "Vaatimuksen kohteen tyyppi"-kenttään FIELD, jolloin tarkistetaan ettei kenttä ole tyhjä.
+Lisätään "kentta1":lle "kohteen tarkistukset"-kohtaan uusi elementti. Valitaan "Vaatimuksen tyyppi"-kohtaan NOT_EMPTY ja "Vaatimuksen kohteen tyyppi"-kenttään FIELD, jolloin tarkistetaan ettei kenttä ole tyhjä.
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-6.png)
 
-Lisätään kohtaan "Vaatimusta rajoittavat kohteet" uusi elementti. Kohteen tyypiksi valitaan FIELD ja kohteen sisällöksi "kentta2", jolloin valitaan kentta2:n tarkistukset rajoittamaan kentta1:n tarkistuksen tapahtumista. Tälle rajoitteelle lisätään uusi tarkistus, jonka kohtaan "Vaatimuksen tyyppi" valitaan IS_EMPTY ja "Vaatimuksen kohteen tyyppi"-kohtaan FIELD. Tällöin alkuperäinen kentta1:n tarkistus suoritetaan vain silloin kun kentta2 on tyhjä.
+Lisätään kohtaan "Vaatimusta rajoittavat kohteet" uusi elementti. Kohteen tyypiksi valitaan FIELD ja kohteen sisällöksi "kentta2", jolloin valitaan "kentta2":n tarkistukset rajoittamaan "kentta1":n tarkistuksen tapahtumista. Tälle rajoitteelle lisätään uusi tarkistus, jonka kohtaan "Vaatimuksen tyyppi" valitaan IS_EMPTY ja "Vaatimuksen kohteen tyyppi"-kohtaan FIELD. Tällöin alkuperäinen "kentta1":n tarkistus suoritetaan vain silloin kun "kentta2" on tyhjä.
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-7.png)
 
-Tämän jälkeen voidaan tehdä rajoite jonka mukaan kentta2 ei saa olla tyhjä mikäli kentta1 on tyhjä. Käytännössä tämä tarkoittaa sitä että sama toistetaan kentta2:lle, ainoana muutoksena se, että operaation kohdelistaan valitaan "Kohteen sisältö"-kohtaan kentta2 ja tämän vaatimusta rajoittavien kohteiden "Kohteen sisältö"-kohtaan valitaan kentta1 (eli kenttäarvot vaihdetaan toisin päin).
+Tämän jälkeen voidaan tehdä rajoite jonka mukaan "kentta2" ei saa olla tyhjä mikäli "kentta1" on tyhjä. Käytännössä tämä tarkoittaa sitä että sama toistetaan "kentta2":lle, ainoana muutoksena se, että operaation kohdelistaan valitaan "Kohteen sisältö"-kohtaan "kentta2" ja tämän vaatimusta rajoittavien kohteiden "Kohteen sisältö"-kohtaan valitaan "kentta1" (eli kenttäarvot vaihdetaan toisin päin).
 
 Tämän jälkeen revision hyväksyminen sallitaan vain mikäli toinen kentistä ei ole tyhjä.
 
@@ -676,11 +680,11 @@ Tämän jälkeen revision hyväksyminen sallitaan vain mikäli toinen kentistä 
 Tämä on lisäesimerkki joka pätee tilanteeseen, jossa halutaan että kahdesta valitusta kentästä vain toisessa saa olla arvo.
 
 Esimerkki havainnollistaa tilanteen siten, että vaaditaan revisiota hyväksyessä arvo jompaan kumpaan kenttään ("kentta1" ja "kentta2").
-Tämä esimerkki on jatkoa esimerkille "Ehdollinen kentän tarkistaminen (1)", ja olettaa alkutilanteen alkavan esimerkin lopusta jolloin ollaan luotu ensimmäiset rajoitteet kentälle kentta1 ja kentta2.
+Tämä esimerkki on jatkoa esimerkille "Ehdollinen kentän tarkistaminen (1)", ja olettaa alkutilanteen alkavan esimerkin lopusta jolloin ollaan luotu ensimmäiset rajoitteet kentille "kentta1" ja "kentta2".
 
-Tämän jälkeen luodaan uusi rajoite kentälle kentta1, jossa tarkistetaan että kenttä kentta1 on tyhjä mikäli kentässä kentta2 on arvo.
+Tämän jälkeen luodaan uusi rajoite kentälle "kentta1", jossa tarkistetaan että kenttä "kentta1" on tyhjä mikäli kentässä "kentta2" on arvo.
 
-Valitaan APPROVE-operaation kohdelistasta kentta1, jossa valmiina tarkistus NOT_EMPTY.
+Valitaan APPROVE-operaation kohdelistasta "kentta1", jossa valmiina tarkistus NOT_EMPTY.
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-8.png)
 
@@ -688,7 +692,7 @@ Lisätään uusi elementti "kohteen tarkistukset"-kohtaan. Valitaan "Vaatimuksen
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-9.png)
 
-Tämän jälkeen luodaan uusi elementti kohtaan "Vaatimusta rajoittavat kohteet", jonka kohtaan "Kohteen tyyppi" valitaan FIELD, "Kohteen sisältö"-kohtaan kentta2.
+Tämän jälkeen luodaan uusi elementti kohtaan "Vaatimusta rajoittavat kohteet", jonka kohtaan "Kohteen tyyppi" valitaan FIELD, "Kohteen sisältö"-kohtaan "kentta2".
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-10.png)
 
@@ -696,11 +700,11 @@ Lisätään uusi elementti "Kohteen tarkistukset"-kohtaan. Valitaan "Vaatimuksen
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-11.png)
 
-Tämän jälkeen kentällä kentta1 tulisi olla kaksi tarkistusta, sekä alunperin luotu NOT_EMPTY että tässä esimerkissä luotu IS_EMPTY:
+Tämän jälkeen kentällä "kentta1" tulisi olla kaksi tarkistusta, sekä alunperin luotu NOT_EMPTY että tässä esimerkissä luotu IS_EMPTY:
 
 ![](./images/datakonfiguraation-muokkaaminen/rajoitteet-esimerkkeja-12.png)
 
-Tämän jälkeen voidaan tehdä rajoite jonka mukaan kentta2 pitää olla tyhjä, mikäli kentta1 ei ole tyhjä. Käytännössä tämä tarkoittaa sitä että sama toistetaan kentta2:lle, ainoana muutoksena se, että operaation kohdelistaan valitaan "Kohteen sisältö"-kohtaan kentta2 ja tämän vaatimusta rajoittavien kohteiden "Kohteen sisältö"-kohtaan valitaan kentta1 (eli kenttäarvot vaihdetaan toisin päin).
+Tämän jälkeen voidaan tehdä rajoite jonka mukaan "kentta2" pitää olla tyhjä, mikäli "kentta1" ei ole tyhjä. Käytännössä tämä tarkoittaa sitä että sama toistetaan "kentta2":lle, ainoana muutoksena se, että operaation kohdelistaan valitaan "Kohteen sisältö"-kohtaan "kentta2" ja tämän vaatimusta rajoittavien kohteiden "Kohteen sisältö"-kohtaan valitaan "kentta1" (eli kenttäarvot vaihdetaan toisin päin).
 
 ### Rajoitteiden kohteiden käyttö
 
