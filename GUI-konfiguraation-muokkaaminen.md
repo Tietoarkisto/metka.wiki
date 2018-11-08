@@ -317,7 +317,7 @@ Selitteissä viitattavat tietotyypit tarkoittavat kentän tyyppiä datakonfigura
 | key|merkkijono| | Näkymään asetettavan datakonfiguraatio-kentän avain|
 | columnFields | taulukko (merkkijono)| | Käytössä mikäli datakonfiguraatio-kentän tietotyyppi on CONTAINER tai REFERENCECONTAINER. ColumnFields sisältää listan niiden kenttien nimistä, jotka CONTAINER-kentästä halutaan näyttää. |
 | displayType|  enumeraatio [(DisplayType)](#displaytype)|| Yliajaa kentän normaalin näkymän. Käytetään esimerkiksi erikoistarkoitukseen luoduissa kentissä, jolloin arvo on "CUSTOM_JS" |
-| multiline|  boolean| false | Asettaa kentän moniriviseksi. Voidaan käyttää esimerkiksi STRING-tyyppisissä kentissä isomman tekstilaatikon näyttämiseksi. |
+| multiline|  boolean| false | Asettaa kentän moniriviseksi. Voidaan käyttää esimerkiksi STRING-tyyppisissä kentissä isomman tekstilaatikon näyttämiseksi. HUOM! DATE, DATETIME ja TIME -tyyppisillä kentillä oltava arvossa false. |
 | disableRemoval|  boolean  |false| Mikäli arvoksi asetetaan true, piilotetaan CONTAINER- tai REFERENCECONTAINER-tyyppisen solun riveiltä poistopainike.|
 | showSaveInfo| boolean| false | Mikäli arvo on true, näyttää CONTAINER-tyyppisen kentän viimeisemmän tallennusajan ja tallentajan. |
 | showRowAmount| boolean| false | Mikäli arvo on true, näytetään sivulla olevan taulukon rivien lukumäärä. |
