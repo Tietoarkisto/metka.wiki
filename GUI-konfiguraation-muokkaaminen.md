@@ -126,168 +126,42 @@ Content-objekti on Container-tyyppinen. Container-tyypin uml-kaavio löytyy uml_
 | contentType | enum |  | Käytössä vain CELL-tyyppisillä Containereilla. Informoi UI:ta kuinka CELL:iä käsitellään. FIELD-arvoa käytetään esittämään datakonfiguraatiossa kuvatut kentät ja niiden kuvaukset. BUTTON-arvo sallii painikkeiden sijoittamisen muiden UI-komponenttien joukkoon.  |
 | rows | taulukko [(Container)](#container) |  | Käytössä vain COLUMN-tyyppisillä  Containereilla. Tähän taulukkoon merkataan Containerin sisältämät ROW-tyyppiset Containerit. |
 | cells | taulukko [(Container)](#container) |  |  Mikäli Containerin tyyppi on ROW , tähän taulukkoon merkataan sen sisältämät CELL-tyyppiset Containerit. |
-| subfieldConfiguration | avain-arvolista (merkkijono):[(Container)](#container) |  | Objekti jolla voidaan yliajaa kenttien konfiguraatioita. Kaikki sisällytetyt objektit tulee olla CELL-tyyppisiä. Objektin avain tulee FieldTitle-tyypin tavoin olla sama kuin halutun kentän "key"-arvo |
+| subfieldConfiguration | avain-arvolista (merkkijono):[(Container)](#container) |  | Objekti, jolla voidaan yliajaa kenttien konfiguraatioita. Kaikki sisällytetyt objektit tulee olla CELL-tyyppisiä. Objektin avain tulee FieldTitle-tyypin tavoin olla sama kuin halutun kentän "key"-arvo |
 | hideButtons | boolean | false | Käytössä vain TAB-tyyppisillä Containereilla. Välilehden sisältämät painikkeet (alalaidassa) piilotetaan mikäli arvo on true. |
 | horizontal | boolean | false | Mikäli arvo on true, näytetään kentän otsikko syötelaatikon vieressä. |
 
-Esimerkki Container-objektista:
+Esimerkki Container-objektista (publicationcomments):
 ```
 {
-    "key": {
-        "type": "STUDY",
-        "version": 1
-    },
-    "content": [
+    "type": "ROW",
+    "cells":
+    [
         {
-            "id": null,
-            "type": "TAB",
-            "permissions": [],
-            "&title": {
-                "default": "Perustiedot"
+            "type": "CELL",
+            "title": "Julkaisuihin liittyviä huomioita",
+            "field": {
+                "key": "publicationcomments",
+                "displayHeader": false,
+                "columnFields": [
+                    "publicationcomment"
+                ],
+                "dialogTitle": {
+                    "key": "publicationcomments",
+                    "ADD": "Lisää julkaisun huomio",
+                    "MODIFY": "Muokkaa julkaisun huomiota",
+                    "VIEW": "Julkaisun huomio"
+                }
             },
-            "hidden": false,
-            "readOnly": null,
-            "content": [
-                {
-                    "id": null,
-                    "type": "COLUMN",
-                    "permissions": [],
-                    "&title": null,
-                    "hidden": false,
-                    "readOnly": null,
-                    "columns": 1,
-                    "rows": [
-                        {
-                            "id": null,
-                            "type": "ROW",
-                            "permissions": [],
-                            "&title": null,
-                            "hidden": false,
-                            "readOnly": null,
-                            "cells": [
-                                {
-                                    "id": null,
-                                    "type": "CELL",
-                                    "permissions": [],
-                                    "&title": {
-                                        "default": "Aineiston nimi"
-                                    },
-                                    "hidden": false,
-                                    "readOnly": null,
-                                    "required": true,
-                                    "contentType": "FIELD",
-                                    "important": false,
-                                    "horizontal": false,
-                                    "field": {
-                                        "key": "title",
-                                        "displayType": null,
-                                        "multiline": false,
-                                        "multichoice": false,
-                                        "columnFields": [],
-                                        "disableRemoval": false,
-                                        "dialogTitle": null,
-                                        "rowsPerPage": null,
-                                        "showSaveInfo": false,
-                                        "displayHeader": true,
-                                        "showReferenceValue": false,
-                                        "showReferenceType": false,
-                                        "showReferenceSaveInfo": false,
-                                        "showReferenceApproveInfo": [],
-                                        "showReferenceState": false,
-                                        "showRowAmount": false,
-                                        "allowDownload": false
-                                    },
-                                    "subfieldConfiguration": {},
-                                    "colspan": 1
-                                }
-                            ]
-                        }
-                    ]
-                },
-            ],
-            "hidePageButtons": false
-        },
-    ],
-    "buttons": [
-        {
-            "type": "SAVE",
-            "customHandler": null,
-            "&title": {
-                "default": "Tallenna"
-            },
-            "isHandledByUser": null,
-            "isHandler": true,
-            "hasHandler": null,
-            "permissions": [
-                "canEditRevision"
-            ],
-            "states": [
-                "DRAFT"
-            ]
-        },
-        {
-            "type": "APPROVE",
-            "customHandler": null,
-            "&title": {
-                "default": "Hyväksy"
-            },
-            "isHandledByUser": null,
-            "isHandler": true,
-            "hasHandler": null,
-            "permissions": [
-                "canApproveRevision"
-            ],
-            "states": [
-                "DRAFT"
-            ]
-        },
-        {
-            "type": "REMOVE",
-            "customHandler": null,
-            "&title": {
-                "default": "Poista"
-            },
-            "isHandledByUser": null,
-            "isHandler": true,
-            "hasHandler": null,
-            "permissions": [
-                "canRemoveRevision"
-            ],
-            "states": [
-                "APPROVED",
-                "DRAFT"
-            ]
-        },
-    ],
-    "fieldTitles": {
-        "affiliation": {
-            "key": "affiliation",
-            "&title": {
-                "default": "Taustaorganisaatio"
-            }
-        },
-        "agency": {
-            "key": "agency",
-            "&title": {
-                "default": "Yksikkö"
-            }
-        },
-        "agencyabbr": {
-            "key": "agencyabbr",
-            "&title": {
-                "default": "Yksikön lyhenne"
-            }
-        },
-    },
-    "dialogTitles": {
-        "notes": {
-            "key": "notes",
-            "&ADD": {
-                "default": "Lisää huomautus"
+            "subfieldConfiguration": {
+                "publicationcomment": {
+                    "field": {
+                        "key": "publicationcomment",
+                        "multiline": true
+                    }
+                }
             }
         }
-    },
-    "subfieldConfiguration": {}
+    ]
 }
 ```
 
