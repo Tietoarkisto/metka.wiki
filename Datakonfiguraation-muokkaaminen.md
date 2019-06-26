@@ -739,7 +739,8 @@ Sarjoitusten näkymät ovat samat kuin rajoituksissa, mutta sarjoitukset tekevä
 ## Konfiguraation poistaminen
 
 Datakonfiguraation poistaminen ei ole suositeltavaa, sillä liian suuret muutokset esimerkiksi aineiston datakonfiguraatiossa voivat johtaa siihen, että jotkin aineistot eivät aukea webbikäyttöliittymän kautta lainkaan - tällöin on hyvä, että aiempaan konfiguraatioon voidaan palata. Jos konfiguraation poistosta kuitenkin ollaan täysin varmoja, se voidaan poistaa suoraan kannasta seuraavalla psql-komennolla:
-+
-+psql -h <tietokanta-palvelimen-osoite> -d <tietokannan-nimi> -U <käyttäjätunnus> -c "DELETE FROM configuration WHERE type = 'STUDY' AND version = '2';"
+
+
+`psql -h <tietokanta-palvelimen-osoite> -d <tietokannan-nimi> -U <käyttäjätunnus> -c "DELETE FROM configuration WHERE type = 'STUDY' AND version = '2';"`
 
 Oheisessa esimerkissä poistetaan STUDY -tyyppisen revisionablen datakonfiguraatio, jonka versionumero on 2.
