@@ -69,6 +69,7 @@ Tässä dokumentissa ohjeistetaan datakonfiguraatioiden muokkaus metkan sisäise
     4. [Ehdollinen kentän tarkistaminen (2)](#ehdollinen-kent%C3%A4n-tarkistaminen-2)
     5. [Rajoitteiden kohteiden käyttö](#rajoitteiden-kohteiden-käyttö)
 7. [Sarjoitukset](#sarjoitukset)
+8. [Konfiguraation poistaminen](#konfiguraation-poistaminen)
 
 ## Muokkauksen aloittaminen
 
@@ -734,3 +735,11 @@ Nimetyllä rajoitteella voidaan käyttää uudelleen rajoiterakenteita, jotka on
 ## Sarjoitukset
 
 Sarjoitusten näkymät ovat samat kuin rajoituksissa, mutta sarjoitukset tekevät rajoituksen sijaan suoritetun operaation kaikille sen kohteille. Esimerkiksi aineistoa tallennettaessa voidaan tallennusoperaatio ohjata aineiston muuttujille. Tämän takia on huomioitavaa, että sarjoituksen lopullisen kohteen on osoitettava revisioitavaan objektiin.
+
+## Konfiguraation poistaminen
+
+Datakonfiguraation poistaminen ei ole suositeltavaa, sillä liian suuret muutokset esimerkiksi aineiston datakonfiguraatiossa voivat johtaa siihen, että jotkin aineistot eivät aukea webbikäyttöliittymän kautta lainkaan - tällöin on hyvä, että aiempaan konfiguraatioon voidaan palata. Jos konfiguraation poistosta kuitenkin ollaan täysin varmoja, se voidaan poistaa suoraan kannasta seuraavalla psql-komennolla:
++
++psql -h <tietokanta-palvelimen-osoite> -d <tietokannan-nimi> -U <käyttäjätunnus> -c "DELETE FROM configuration WHERE type = 'STUDY' AND version = '2';"
+
+Oheisessa esimerkissä poistetaan STUDY -tyyppisen revisionablen datakonfiguraatio, jonka versionumero on 2.
