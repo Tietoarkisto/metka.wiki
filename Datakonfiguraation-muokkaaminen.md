@@ -738,8 +738,9 @@ Sarjoitusten näkymät ovat samat kuin rajoituksissa, mutta sarjoitukset tekevä
 
 ## Konfiguraation poistaminen
 
-Datakonfiguraation poistaminen ei ole suositeltavaa, sillä liian suuret muutokset esimerkiksi aineiston datakonfiguraatiossa voivat johtaa siihen, että jotkin aineistot eivät aukea webbikäyttöliittymän kautta lainkaan - tällöin on hyvä, että aiempaan konfiguraatioon voidaan palata. Jos konfiguraation poistosta kuitenkin ollaan täysin varmoja, se voidaan poistaa suoraan kannasta seuraavalla psql-komennolla:
+Datakonfiguraation poistaminen ei ole suositeltavaa, sillä liian suuret muutokset datakonfiguraatiossa voivat rikkoa olemassa olevia revisioita katselukelvottomiksi - tällöin on hyvä, että aiempaan konfiguraatioon voidaan palata. Muutoksia tallennettaessa Metka ilmoittaa, mikäli konfiguraatiomuutosten tallentaminen aiheuttaa ongelmia joissakin revisioissa, ja kyseiset revisiot listataan huomautus-modaalidialogiin.
 
+Jos konfiguraation poistosta ollaan varmoja, se voidaan poistaa suoraan kannasta seuraavalla psql-komennolla:
 
 `psql -h <tietokanta-palvelimen-osoite> -d <tietokannan-nimi> -U <käyttäjätunnus> -c "DELETE FROM configuration WHERE type = 'STUDY' AND version = '2';"`
 
