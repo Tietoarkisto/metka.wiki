@@ -187,8 +187,7 @@ Seuraavaksi tee listalla näytettäville kentille **DEPENDENCY**-tyyppiset viitt
 
 Tee molemmille DEPENDENCY:ille REFERENCE-tyyppinen kenttä **Kentät**-välilehdeltä. Anna kentille avaimet (studytitle, studyids - studyids siksi, että studyid on varattu samannimiselle STRING-tyyppiselle kentälle). Anna **kenttätyypiksi** REFERENCE, ruksaa **on alikenttä** ja anna **viitteen avaimeksi** vastaava viittaus, jonka äsken loit (studyids:ille studyid_ref ja studytitle:lle studytitle_ref).
 
-[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency.png|alt=reference_field.png]]
-[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/dependency_title.png|alt=reference_field_title.png]]
+[[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/ref_field.png|alt=ref_field.png]]
 
 Lopuksi muokkaa luomaasi REFERENCECONTAINER:ia ja lisää sille alikentiksi nämä kaksi kenttää.
 
