@@ -240,7 +240,7 @@ Seuraavaksi luo operaatiolle uusi kohde lisää-napista. Tässä tapauksessa hal
 
 [[https://github.com/Tietoarkisto/metka/wiki/images/esimerkkeja/sarjoitus.png|alt=sarjoitus.png]]
 
-Luotuasi sarjoituksen onnistuneesti, voit siirtyä haluamaasi sarjaan 'Sarjat'-välilehden kautta ja poistaa sen. 
+Luotuasi sarjoituksen onnistuneesti, voit siirtyä haluamaasi sarjaan 'Sarjat'-välilehden kautta ja poistaa sen; Samalla Metka poistaa sarjaan liittyvät aineistot. 
 
 Sarjoituksen rajoitteet käyttävät suurilta osin samoja komponentteja, kuin rajoitteet-välilehdellä ja ne kannattaa suurimmaksi osaksi konfiguroida sieltä puolelta selkeyden vuoksi.
 
