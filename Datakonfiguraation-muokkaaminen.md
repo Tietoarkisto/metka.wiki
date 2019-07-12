@@ -597,8 +597,8 @@ Kohteen tarkistukset-listaan lisätään kohteelle halutut tarkistukset. Tarkist
 |UNIQUE| kohteen arvo tulee olla uniikki, kielistetyille arvoille tarkistukset tehdään erikseen.|
 |FREE_TEXT| tarkistaa SELECTION-listan vapaatekstikentän olevan valittuna.|
 |REGEX| kohteen arvon tulee vastata “vaatimuksen kohteen sisältö”-kohtaan annettua säännöllistä lauseketta.|
-|INCREASING| kohteen arvon tulee kasvaa revisioiden välillä - se ei koskaan voi laskea. CONTAINERIT ja QUERYT eivät voi olla tämän tarkistuksen kohteena.|
-|DECREASING| kohteen arvon tulee laskea revisioiden välillä - se ei koskaan voi kasvaa. CONTAINERIT ja QUERYT eivät voi olla tämän tarkistuksen kohteena.|
+|INCREASING| kohteen (voi olla ainoastaan tyyppiä FIELD) arvon tulee kasvaa revisioiden välillä - se ei koskaan voi laskea. CONTAINERIT ja QUERYT eivät voi olla tämän tarkistuksen kohteena.|
+|DECREASING| kohteen (voi olla ainoastaan tyyppiä FIELD) arvon tulee laskea revisioiden välillä - se ei koskaan voi kasvaa. CONTAINERIT ja QUERYT eivät voi olla tämän tarkistuksen kohteena.|
 
 ### Nimetyt rajoitteet
 
