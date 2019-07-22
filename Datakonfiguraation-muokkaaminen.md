@@ -291,7 +291,7 @@ DEPENDENCY- ja JSON-tyyppisten viittausten muokattavat kentät ovat muutoin sama
 
 ![](./images/datakonfiguraation-muokkaaminen/broken-reference.png)
 
-Mikäli Metka kohtaa (esimerkiksi datakonfiguraatioon tehtyjen muutosten seurauksena) rikki menneitä viitteitä, tämä ilmoittaa asiasta modaalidialogilla, josta käy ilmi esim. mahdollinen puuttuva viittausavain, mikäli kenttä on poistettu viitatun revisionablen kenttäkonfiguraatiosta.
+Mikäli Metka kohtaa (esimerkiksi datakonfiguraatioon tehtyjen muutosten seurauksena) rikki menneitä viitteitä, tämä ilmoittaa asiasta modaalidialogilla, josta käy ilmi esim. mahdollinen puuttuva viittausavain, mikäli kenttä on poistettu viitatun revisionablen datakonfiguraatiosta, tai sen kenttäavainta on muutettu.
 
 ### Viittausavain *(key)*
 
