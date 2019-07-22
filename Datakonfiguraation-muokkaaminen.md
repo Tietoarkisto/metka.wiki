@@ -289,6 +289,10 @@ Viittauksia käytetään kun halutaan tallentaa tietoa viitaten revisioon itseen
 REVISIONABLE-ja REVISION-tyyppisten viittausten muokattavat kentät ovat samat: Viittausavain on kyseisen viittausobjektin identifioiva nimi, viittaustyyppi on yksi alla määritellyistä viittaustyypeistä, viittauksen kohteeseen määritellään, minkä tyyppiseen konfiguraatioon viitataan (STUDY,SERIES tai vastaava). Polku tekstiin on viitattasta entiteetistä haluttu kentän nimi. Mikäli 'vain hyväksytyt'-valinta on tehty, hakee järjestelmä viittaukset vain hyväksytyille entiteeteille, ja mikäli 'ohita poistetut' on valittu, järjestelmä jättää poistetuksi merkityt entiteetit huomiotta viittausten hakemisessa.
 DEPENDENCY- ja JSON-tyyppisten viittausten muokattavat kentät ovat muutoin samat kuin REVISIONABLE-tai REVISION-viittausten, ilman valintoja hyväksytyille tai poistetuille.
 
+![](./images/datakonfiguraation-muokkaaminen/broken-reference.png)
+
+Mikäli Metka kohtaa (esimerkiksi datakonfiguraatioon tehtyjen muutosten seurauksena) rikki menneitä viitteitä, tämä ilmoittaa asiasta modaalidialogilla, josta käy ilmi esim. mahdollinen puuttuva viittausavain, mikäli kenttä on poistettu viitatun revisionablen kenttäkonfiguraatiosta.
+
 ### Viittausavain *(key)*
 
 Viittausavain on uniikki avain, jolla viittausobjekti haetaan muihin objekteihin.
